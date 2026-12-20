@@ -1,0 +1,152 @@
+<html lang='en'>
+
+<head>
+    <meta content='text/html; charset=UTF-8' http-equiv='Content-Type'>
+    <meta charset='utf-8'>
+    <meta content='width=device-width' name='viewport'>
+    <meta content='#000000' name='theme-color'>
+    <meta content='noindex' name='robots'>
+    <link rel="icon" type="image/x-icon" href="assets/icons/glitch.ico">
+    <title>ERROR 404: PAGE NOT FOUND</title>
+</head>
+
+<body style="background-color: black;">
+    <main>
+        <script crossorigin='anonymous'
+            integrity='sha512-yBpuflZmP5lwMzZ03hiCLzA94N0K2vgBtJgqQ2E1meJzmIBfjbb7k4Y23k2i2c/rIeSUGc7jojyIY5waK3ZxCQ=='
+            referrerpolicy='no-referrer'
+            src='https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.1/jquery.slim.min.js'></script>
+        <script crossorigin='anonymous'
+            integrity='sha512-6+YN/9o9BWrk6wSfGxQGpt3EUK6XeHi6yeHV+TYD2GR0Sj/cggRpXr1BrAQf0as6XslxomMUxXp2vIl+fv0QRA=='
+            referrerpolicy='no-referrer'
+            src='https://cdnjs.cloudflare.com/ajax/libs/howler/2.2.3/howler.min.js'></script>
+
+        <div id="center">
+            <div class="glitch" id="glitchdialog">
+                <div id="img" alt="glitch" class="glitch1" src="assets/images/glitch.png"></div>
+            </div>
+        </div>
+        <style>
+
+            body
+            {
+                background-image: url("assets/images/bgGlitch.gif");
+                background-size: 50%;
+                background-repeat: repeat;
+            }
+
+            .glitch 
+            {
+                background-size: contain;
+                background-position: center;
+                background-repeat: no-repeat;
+
+                min-width: 320px;
+                max-width: 100%;
+                min-height: 320px;
+                max-height: 100%;
+                position: relative;
+                color: black;
+                cursor: pointer;
+            }
+
+            .glitch #img {
+                position: absolute;
+                height: 100%;
+                width: 100%;
+                object-fit: contain;
+                image-rendering: pixelated;
+            }
+
+            html {
+                position: relative;
+            }
+
+            a {
+                text-decoration: none;
+            }
+
+
+            body {
+                background-color: black;
+                color: #ffffff;
+                padding: 0;
+                margin: 0;
+            }
+
+            .hidden {
+                display: none !important;
+            }
+
+            #center {
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                width: 100%;
+                height: 100%;
+                overflow: hidden;
+            }
+
+            #ytand {
+                position: relative;
+                display: grid;
+                width: 100vw;
+                height: 100vh;
+                margin: 0;
+                color: #353535;
+                place-items: center center;
+            }
+
+            #ytand #image {
+                width: 100vw;
+                height: 100vh;
+                background-repeat: repeat;
+            }
+
+            #ytand #text {
+                position: absolute;
+                left: 0;
+                top: 0;
+                width: 810px;
+                z-index: 10;
+                text-align: center;
+                font-family: Tahoma, sans-serif;
+            }
+
+            #ytand #text div {
+                position: absolute;
+                width: 810px;
+            }
+        </style>
+        <script>
+
+            let random = Math.floor(Math.random() * 10);
+            let dialog = document.getElementById("glitchdialog");
+
+            dialog.style.backgroundImage = `url("assets/dialogs/dialog` + random + `.png")`;
+
+            let started = false;
+
+            const sound = new Howl({
+                src: ['assets/sounds/ambienceGlitch.ogg'],
+                volume: 1,
+                loop: true,
+                onplay: () => { started = true; },
+                onplayerror: () => sound.once('unlock', () => sound.play())
+            });
+
+            sound.play();   
+
+            //this code was partially obtained from the deltarune website dogcheck, hence why I used jquery here and nowhere in other pages.
+            
+            $(document).on('click', '.glitch', function () 
+            {
+                if (!started) return;   
+                sound.playing() ? sound.pause() : sound.play();
+            });
+
+        </script>
+    </main>
+</body>
+
+</html>

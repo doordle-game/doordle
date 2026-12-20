@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Info</title>
+    <link rel="icon" type="image/x-icon" href="assets/icons/icon.ico">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap" rel="stylesheet">
+</head>
+<style>
+    .container {
+        margin: 20px auto;
+    }
+
+    h2,
+    p, h6 {
+        text-align: justify;
+        margin: 10px;
+    }
+
+    h6
+    {
+        font-weight: bold;
+        color: #A6E2F9;
+    }
+
+    .green
+    {
+        color: #579766;
+    }
+
+    .yellow
+    {
+        color: #C39450;
+    }
+
+    .red
+    {
+        color: #A65A53;
+    }
+
+</style>
+
+<body>
+    
+<div class="helpInfo container" id="helpInfo">
+
+    <h1>DOORdle Info</h1>
+    <h3><a href="index.html">Go Back</a></h3>
+
+    <h2>- General</h2>
+    <p>
+        You have 5 guesses to try to figure out today's entity (includes some hazards).
+        Pick an entity through the textbox or use the Random Guess button to send a guess.
+        <br>
+        The specific hint columns will be explained below.
+        <br>
+        If a column is colored <span class="green">GREEN</span>, it means that the correct entity shares the same property.
+        If a column is colored <span class="yellow">YELLOW</span>, it means that the correct entity's property is CLOSE. Specifics will be listed below.
+        If a column is colored <span class="red">RED</span>, it means that the correct entity's property is totally different.
+    </p>
+
+    <h2>- Entities</h2>
+    <p>
+        The guess selection includes every entity and some hazards from every floor and vision.
+        This includes friendly entities as well (El Goblino, Grampy, etc).
+        <br>
+        Entity variants are counted as separate entities (i.e. Retro Rush is separate from standard Rush).
+    </p>
+
+    <h2>- Floor(s)</h2>
+    <h6>The Hotel, The Mines, The Backdoor, The Archives, The Outdoors, The Stairwell, Battle Mode, Chaos Mode, Daily Runs, Hotel-, Super Hard Mode, Retro Mode, Trick or Treat, Cringle's Workshop, Rush Mode, The Rooms, The Candy Vault</h6>
+    <p>
+        The Floor column indicates every Floor or Vision in which the entity can be found. This does <b>NOT</b> include
+        the Admin Panel or Modifiers.
+        <br>
+        If a Floor guess is coloured <span class="yellow">yellow</span>, it means that there's at least one floor in common with the correct answer.
+    </p>
+
+    <h2>- Highest Damage Dealt</h2>
+    <p>
+        This column indicates the highest damage an entity can deal in a single hit. It can range from 0 (friendly entities) to Instant Death.
+        <br>
+        If a Damage Dealt guess is coloured <span class="yellow">yellow</span>, it means that the correct damage is within 15 damage of difference.
+        <br>
+        Sally's damage, being percentage based, is the damage she deals at 100 damage, which means roughly 33 for the standard variant and 66 for the Trick or Treat 2025 variant (Princess Sally)
+    </p>
+
+    <h2>- Crucifiable</h2>
+    <p>
+        This column indicates whether or not can the entity be crucified. This <b>DOES</b> include entities crucifixions
+        that can only be seen through the use of the Admin Panel and Modifiers.
+    </p>
+
+    <h2>- Update Released</h2>
+    <h6>Release, Hotel+ Update, April Fools 2023 (Super Hard Mode), Modifiers Update, The HUNT: First Edition, April
+        Fools 2024 (Retro Mode), The Mines Update, The Content Update, The Great Outdoors, Trick or Treat 2025,
+        Cringle's Workshop Update, Chaos Mode Update, April Fools 2026 (Rush Mode), The Archives Update, Access Granted Update, The
+        Candy Vault Update</h6>
+    <p>
+        This column indicates the update in which the entity was released. Entities that were reworked entirely (like
+        Sally) only include the update in which they were updated.
+        If an entity was released slightly after an update (like Glitch and Charles) it will still be included in the
+        nearest update.
+        <br>
+        If an Update Released guess is <span class="yellow">yellow</span>, it means that the correct release guess is CLOSE to what was guessed.
+        <br>
+        For example, if the correct entity was Rush and you guessed El Goblino, the Update Released column would show "Hotel+" in <span class="yellow">yellow</span>.
+    </p>
+
+    <h2>- Intelligence</h2>
+    <h6>Unknown, Hazard, Mechanical, Low, Mid, High</h6>
+    <h2>- Danger</h2>
+    <h6> None, Mid, High</h6>
+    
+    <p>
+        These two columns indicate the Intelligence and Danger levels indicated in the Journal.
+        <br>
+        For entities not included in the journal these two categories are made up based on their general danger and threat level.
+        Event entity variants refer to their standard variant' categories.
+        <br>
+        All hazards are to be considered of "High" danger and "Hazard" intelligence.
+        <br>
+        If an Intelligence / Danger guess is <span class="yellow">yellow</span>, it means that the correct guess is close
+    </p>
+
+    <h2>- Colour</h2>
+    <h6> Red, Orange, Yellow, Green, Blue, Purple, Pink, Beige, Brown, Grey, White, Black</h6>
+    
+    <p>
+        This column indicates the colour scheme of the entity. 
+        <br>
+        The colours were chosen based on the renders from the wiki.
+        <br>
+        I tried restricting myself with the amount of colours, so colours like dark red will be listed as just red.
+        <br>
+        Even the smallest colour detail will be included to favor a broader analysis.
+        <br>
+        If a Colour guess is <span class="yellow">yellow</span>, it means that the correct guess has at least one colour in common with what was guessed.
+    </p>
+</div>
+
+
+    <script src="js/cookies.js"></script>
+    <script src="js/volumeranges.js"></script>
+    <script src="js/themes.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOORdle</title>
+    <link rel="icon" type="image/x-icon" href="assets/icons/icon.ico">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap" rel="stylesheet">
+
+    <meta content="DOORdle" property="og:title" />
+    <meta content="a DOORS entity guessing game inspired by wordle, isaacle.net and ultrakidle.online" property="og:description" />
+    <meta content="https://url" property="og:url" />
+    <meta content="https://url/assets/images/logo.png" property="og:image" />
+    <meta content="#FFDEBD" data-react-helmet="true" name="theme-color" />
+</head>
+
+<style>
+
+
+
+</style>
+
+<body>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/howler/2.2.4/howler.min.js"
+        integrity="sha512-xi/RZRIF/S0hJ+yJJYuZ5yk6/8pCiRlEXZzoguSMl+vk2i3m6UjUO/WcZ11blRL/O+rnj94JRGwt/CHbc9+6EA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+    <div class="topbar" id="header">
+        <span class="audionav menuitem">
+            <div class="row">
+                <img src="assets/images/iconSfx.png" alt="SFX Icon" id="iconSfx" class="pointer hoverborder recolorableIcon"
+                    onclick="toggleSfx()">
+                <input type="range" class="range recolorableIcon pointer" id="rangeSfx" min="0" max="1" step="0.01"
+                    value="0.5" style="--range-progress: 0.5" oninput="updateSfx(this.value)">
+            </div>
+            <div class="row">
+                <img src="assets/images/iconAmbience.png" alt="Ambience Icon" id="iconAmbience"
+                    class="pointer hoverborder recolorableIcon" onclick="toggleAmbience()">
+                <input type="range" class="range recolorableIcon pointer" id="rangeAmbience" min="0" max="1" step="0.01"
+                    value="0.5" style="--range-progress: 0.5" oninput="updateAmbience(this.value)">
+            </div>
+        </span>
+        <span class="infonav menuitem pointer hoverborder">
+            <span class="row" onclick="window.location.href='info.html'"">
+                <img src="assets/images/iconInfo.png" alt="info icon" id="iconInfo" class="recolorableIcon"> <span
+                    class="infotext"> Info </span>
+            </span>
+        </span>
+        <span class="logonav pointer hoverborder">
+            <img src="assets/images/logo.png" alt="logo" onclick="" class="recolorableIcon">
+        </span>
+        <span class="placeholdernav menuitem" onclick="window.location.href='404.html'">ㅤ</span>
+        <span class="themenav menuitem opaque">
+            <div class="themerow">
+                <span class="popupTrigger">
+                    <img src="assets/images/iconInfo.png" alt="theme info icon" id="iconInfoTheme"
+                        class="pointer hoverborder recolorableIcon">
+                    <span class="popup infopop">Click to select your theme! This is only a cosmetic change!</span>
+                </span> <span class="infotext"> Theme </span>
+            </div>
+            <div class="themerow">
+                <button class="popupTrigger pointer hoverborder themeBtn hotelTheme" value="0"
+                    onclick="changeTheme(this)"><span class="popup themepop hotelTheme">The Hotel</span></button>
+                <button class="popupTrigger pointer hoverborder themeBtn minesTheme" value="1"
+                    onclick="changeTheme(this)"><span class="popup themepop minesTheme">The Mines</span></button>
+                <button class="popupTrigger pointer hoverborder themeBtn archivesTheme" value="2"
+                    onclick="changeTheme(this)"><span class="popup themepop archivesTheme">The Archives</span></button>
+                <button class="popupTrigger pointer hoverborder themeBtn outdoorsTheme" value="3"
+                    onclick="changeTheme(this)"><span class="popup themepop outdoorsTheme">The Outdoors</span></button>
+                <button class="popupTrigger pointer hoverborder themeBtn stairwellTheme" value="4"
+                    onclick="changeTheme(this)"><span class="popup themepop stairwellTheme">The Stairwell</span></button>
+                <button class="popupTrigger pointer hoverborder themeBtn backdoorTheme" value="5"
+                    onclick="changeTheme(this)"><span class="popup themepop backdoorTheme">The Backdoor</span></button>
+                <button class="popupTrigger pointer hoverborder themeBtn visionTheme" value="6"
+                    onclick="changeTheme(this)"><span class="popup themepop visionTheme">Vision</span></button>
+                <button class="popupTrigger pointer hoverborder themeBtn cringleTheme" value="7"
+                    onclick="changeTheme(this)"><span class="popup themepop cringleTheme">Cringle's Workshop</span></button>
+            </div>
+        </span>
+    </div>
+
+    <div class="main container" id="mainContainer">
+        <p>Guess today's entity!</p>
+
+        <button class="pointer hoverborder btnPlay" onclick="startGame()">
+            <img src="assets/images/iconPlay.png" alt="play icon" class="recolorableIconBG"> <span>PLAY</span>
+        </button>
+
+        <p>Refreshes in:</p>
+        <p class="timer" id="lblTimer"></p>
+    </div>
+    
+    <div class="endscreen container hidden" id="endContainer">
+
+        <div class="endTop correctRow guessRow gridRow">
+            <h1>Today's answer is</h1>
+            <div class="guess cell entityCell correctCell" id="correctCell">
+
+            </div>
+        </div>
+
+        <div class="endMid">
+            <div class="results">
+                <div class="answers">
+                    <p id="lblAnswerCounter">
+                        Your answers: X/5
+                    </p>
+                    <div id="resultsGrid">
+
+                    </div>
+
+                    <div class="resultsButtons">
+                        <button class="pointer hoverborder btnResults" onclick="copyResults()">
+                            <img src="assets/images/iconShare.png" alt="share icon" class="recolorableIconBG" id="iconShare"> <span id="lblShare">SHARE</span>
+                        </button>
+                        <button class="pointer hoverborder btnResults" onclick="showGuesses()">
+                            <img src="assets/images/iconView.png" alt="view icon" class="recolorableIconBG"> <span>VIEW</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="cringleContainer">
+                <p class="lblCringleDialogue" id="lblCringleDialogue">ayy you did it <br> good job bruh</p>
+                <img src="https://static.wikitide.net/doorswiki/thumb/a/aa/Cringle_render.png/806px-Cringle_render.png" alt="cringle">
+            </div>
+        </div>
+
+        <div class="endEnd">
+            <p id="lblWinResult">You won!</p>
+            <p id="lblTotalWins">Total wins: 67</p>
+            <p id="lblWinrate">Winrate: 67%</p>
+        </div>
+
+    </div>
+
+    <div class="game container hidden" id="gameContainer">
+        <span class="lblAlert" id="lblAlert">Invalid Guess!</span>
+        <div class="gameToprow">
+            <label for="txtGuess" class="nav lblGuess" id="lblGuess">Guess 0/5</label>
+            <div class="autocomplete">
+                <input type="text" name="txtGuess" id="txtGuess" placeholder="Pick an entity..." autocomplete="off">
+            </div>
+
+            <span class="halfnav">
+                <button class="btnGuess popupTrigger hoverborder pointer" onclick="makeGuess()"><span class="popup btnpop">Send your guess</span><img src="assets/images/iconSend.png" alt="send icon" class="recolorableIconBG"></button>
+                <span>or</span>
+                <button class="btnGuess popupTrigger hoverborder pointer" onclick="randomGuess()"><span class="popup btnpop">Random guess</span><img src="assets/images/iconRandom.png" alt="random guess icon" class="recolorableIconBG"></button>
+            </span>
+        </div>
+
+        <div class="gameGrid">
+            <div class="gridContainer" id="gridContainer">
+
+                <div class="gridRow gridHeaderRow">
+                    <div class="gridHeader cell popupTrigger"> Entity
+                        <span class="popup headerpop">
+                            The entity's name (also includes some hazards)
+                        </span>
+                    </div>
+
+                    <div class="gridHeader cell popupTrigger"> Floor(s)
+                        <span class="popup headerpop">  
+                            Floors in which you can find the entity (Does not include Admin Panel or Modifiers)
+                        </span>
+                    </div>
+
+                    <div class="gridHeader cell popupTrigger"> Highest DMG Dealt
+                        <span class="popup headerpop">
+                            The most amount of damage the entity can deal in a single hit at 100 health, across all sources
+                        </span>
+                    </div>
+
+                    <div class="gridHeader cell popupTrigger"> Update Released
+                        <span class="popup headerpop">
+                            Any major update included in the in-game update log.
+                        </span>
+                    </div>
+
+                    <div class="gridHeader cell popupTrigger"> Crucifiable
+                        <span class="popup headerpop">
+                            Yes / No (Includes entities that can be crucified only via Modifiers or Admin Panel)
+                        </span>
+                    </div>
+
+                    <div class="gridHeader cell popupTrigger"> Intelligence
+                        <span class="popup headerpop">
+                            Unknown, Hazard, Mechanical, Low, Mid, High
+                        </span>
+                    </div>
+
+                    <div class="gridHeader cell popupTrigger"> Danger
+                        <span class="popup headerpop">
+                            Unknown, None, Mid, High
+                        </span>
+                    </div>
+
+                    <div class="gridHeader cell popupTrigger"> Colour
+                        <span class="popup headerpop">
+                            Red, Green, Blue, etc
+                        </span>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+        
+    </div>
+
+    <div class="credits container">
+        <p>
+            <a class="DOORS hoverborder pointer" href="https://www.roblox.com/games/6516141723/DOORS">DOORS</a>👁️ by 
+            <a class="LSPLASH"href="https://www.roblox.com/communities/3049798/LSPLASH">LSPLASH</a> 
+        </p>
+        <p>
+            This website is unofficial and not affiliated with
+            <a class="LSPLASH" href="https://www.roblox.com/communities/3049798/LSPLASH">LSPLASH</a>
+        </p>
+        <p>
+            Most Assets were obtained from the <a href="https://doorsgame.wiki/wiki/DOORS_Wiki" class="DOORS hoverborder pointer">DOORS Wiki</a>
+        </p>
+        <p>
+            Created by @<a href="https://x.com/blackkout007">blackout007</a>
+        </p>
+        <p>
+            <a href="policy.html">Read the Cookie Policy</a>
+        </p>
+    </div>
+
+    <script src="js/cookies.js"></script>
+    <script src="js/volumeranges.js"></script>
+    <script src="js/themes.js"></script>
+    <script src="js/timer.js"></script>
+    <script src="js/autocomplete.js"></script>
+    <script src="js/random.js"></script>
+    <script src="js/gamelogic.js"></script>
+    <script src="js/sound.js"></script>
+
+    <script>
+
+       
+    </script>
+</body>
+</html>
