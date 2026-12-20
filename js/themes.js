@@ -3,7 +3,7 @@ const savedTheme = getCookie("doordle-theme");
 if (savedTheme)
     applyTheme(savedTheme);
 else
-    applyTheme(1);
+    applyTheme(0);
 
 markSelectedTheme();
 

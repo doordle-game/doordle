@@ -58,7 +58,8 @@ function checkGameCookies() {
     }
 }
 
-function startGame() {
+function startGame() 
+{
     document.getElementById("gameContainer").classList.remove("hidden");
     document.getElementById("mainContainer").classList.add("hidden");
 
@@ -305,6 +306,9 @@ function endSequence()
     let randomdialog = Math.floor(Math.random() * (won ? windialog.length : losedialog.length));
     let dialogue = won ? windialog[randomdialog] : losedialog[randomdialog];
     document.getElementById("lblCringleDialogue").innerHTML = dialogue;
+
+    if(!hasFinished)
+        playSfx(sfxWin);
 
     setCookie("totalWins", wins);
     setCookie("totalLosses", losses);

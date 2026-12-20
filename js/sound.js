@@ -18,6 +18,11 @@ let sfxThemeChange = new Howl({
     volume: sfxVol
 })
 
+let sfxWin = new Howl({
+    src: ['assets/sounds/sfxWin.mp3'],
+    volume: sfxVol
+})
+
 const sfxclass = ".pointer";
 
 function playSfx(sound) {
@@ -59,8 +64,9 @@ window.ambienceSound = new Howl({
 
 setVolumes();
 
-function getAmbience() {
-    let theme = getCookie("doordle-theme");
+function getAmbience() 
+{
+    let theme = getCookie("doordle-theme") || "0";
     let url = "";
 
     switch (theme) {
