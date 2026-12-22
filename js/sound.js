@@ -75,7 +75,7 @@ function getAmbience()
         case "2": url = "assets/sounds/ambienceArchives.flac"; break;
         case "3": url = "https://static.wikitide.net/doorswiki/f/f2/Leaves.mp3"; break;
         case "4": url = "https://static.wikitide.net/doorswiki/8/8c/StairwellAmbienceLoop.ogg"; break;
-        case "5": url = "https://static.wikitide.net/doorswiki/c/cb/Audio_loserredo2.ogg"; break;
+        case "5": url = "assets/sounds/ambienceBackdoor.flac"; break;
         case "6": url = "assets/sounds/ambienceGlitch.ogg"; break;
         case "7": url = "assets/sounds/ambienceCringle.flac"; break;
     }
