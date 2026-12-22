@@ -318,7 +318,7 @@ function endSequence()
 
 function copyResults() {
     let blorb =
-        `DOORdle ${new Date().toLocaleDateString()}\n\n${(guesscounter == 5 && !won) ? "X" : guesscounter}/5\n\n${emojiResults}`;
+        `DOORdle ${new Date().toLocaleDateString()}\n\n${(guesscounter == 5 && !won) ? "X" : guesscounter}/5\n\n${emojiResults}\n\nhttps://doordle-game.github.io/doordle/`;
 
     navigator.clipboard.writeText(blorb);
 
