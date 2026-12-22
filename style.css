@@ -1264,20 +1264,3 @@ body {
         margin: 16px 0;
     }
 }
-
-@media (max-width: 350px) {
-    .gridContainer {
-        --gridFont: 7.5px;
-        --gridHeader: 6.5px;
-    }
-}
-
-@media (min-width: 520px) {
-    .gridContainer {
-        --gridFont: 11px;
-        --gridHeader: 10px;
-        --gridRow: 78px;
-        --gridImg: 36px;
-        grid-template-rows: 38px;
-    }
-}
