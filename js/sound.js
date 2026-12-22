@@ -72,12 +72,12 @@ function getAmbience()
     switch (theme) {
         case "0": url = "https://static.wikitide.net/doorswiki/0/0b/HotelAmbience.wav"; break;
         case "1": url = "https://static.wikitide.net/doorswiki/0/0c/MinesAmbience2.mp3"; break;
-        case "2": url = "https://static.wikitide.net/doorswiki/8/89/LSPLASH_-_Reconnecting.mp3"; break;
+        case "2": url = "assets/sounds/ambienceArchives.flac"; break;
         case "3": url = "https://static.wikitide.net/doorswiki/f/f2/Leaves.mp3"; break;
         case "4": url = "https://static.wikitide.net/doorswiki/8/8c/StairwellAmbienceLoop.ogg"; break;
         case "5": url = "https://static.wikitide.net/doorswiki/c/cb/Audio_loserredo2.ogg"; break;
         case "6": url = "assets/sounds/ambienceGlitch.ogg"; break;
-        case "7": url = "https://static.wikitide.net/doorswiki/8/88/FigureLodgeLoop.ogg"; break;
+        case "7": url = "assets/sounds/ambienceCringle.flac"; break;
     }
 
     return url;

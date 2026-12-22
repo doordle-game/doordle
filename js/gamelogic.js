@@ -293,14 +293,15 @@ function endSequence()
         "ayyy you did it <br> good job bruh",
         "congrats bruh <br> you got it",
         "good job gang <br> i'd give you a peppy mint, if i had one",
-        "waow bruh"
+        "waow good work",
+        "nice one bruh"
     ]
 
     let losedialog = [
         "nah bruh you'll get it next time",
         "bruh wat the flip",
         "oh nah boi you messed up",
-        "get outta here bruh",
+        "get outta here bruh"
     ]
 
     let randomdialog = Math.floor(Math.random() * (won ? windialog.length : losedialog.length));
