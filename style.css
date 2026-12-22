@@ -1128,15 +1128,15 @@ body {
     }
 
     .gridContainer {
-        --gridFont: 10px;
-        --gridHeader: 11px;
+        --gridFont: 9px;
+        --gridHeader: 8px;
         --gridRow: 50px;
         --gridImg: 28px;
 
         grid-template-columns: minmax(0, 1.35fr) repeat(7, minmax(0, 1fr));
         grid-template-rows: 30px;
         grid-auto-rows: var(--gridRow);
-        gap: 3px;
+        gap: 2px;
     }
 
     .cell {
