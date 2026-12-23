@@ -523,7 +523,7 @@
         "iscrux": "Yes",
         "update": "Release",
         "danger": "High",
-        "intel": "Mid",
+        "intel": "Unknown",
         "colors": [
             "Black",
             "White",
@@ -540,7 +540,7 @@
         "iscrux": "Yes",
         "update": "The Mines Update",
         "danger": "High",
-        "intel": "Mid",
+        "intel": "Unknown",
         "colors": [
             "Black",
             "White",
@@ -591,7 +591,7 @@
         "iscrux": "Yes",
         "update": "The Mines Update",
         "danger": "High",
-        "intel": "Mid",
+        "intel": "Unknown",
         "colors": [
             "Black",
             "White",
@@ -1416,7 +1416,7 @@
         "iscrux": "Yes",
         "update": "April Fools 2023 (Super Hard Mode)",
         "danger": "High",
-        "intel": "Mid",
+        "intel": "Unknown",
         "colors": [
             "Green",
             "Orange",
@@ -1973,7 +1973,7 @@
         "iscrux": "No",
         "update": "Cringle's Workshop Update",
         "danger": "None",
-        "intel": "Mid",
+        "intel": "Unknown",
         "colors": [
             "Blue",
             "White"
@@ -2051,7 +2051,7 @@
         "iscrux": "Yes",
         "update": "April Fools 2026 (Rush Mode)",
         "danger": "High",
-        "intel": "Mid",
+        "intel": "Unknown",
         "colors": [
             "Black",
             "Grey",
