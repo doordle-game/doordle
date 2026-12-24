@@ -249,6 +249,12 @@ body {
     border: 5px solid #D7F4FC;
 }
 
+.vaultTheme {
+    background-color: #4B1814;
+    color: #FFC48C;
+    border: 5px solid #FFC48C;
+}
+
 .pointer {
     cursor: pointer
 }

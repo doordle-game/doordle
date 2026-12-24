@@ -20,7 +20,27 @@ function createMulberry32(seed)
     };
 }
 
-function randomInt(min, max) 
+function getRandomInt(min, max) 
 {
     return Math.floor(srng() * (max - min + 1)) + min;
+}
+
+function getYesterday(min, max) 
+{
+    let yesterday = new Date();
+    yesterday.setDate(yesterday.getDate() - 1);
+
+    let ysrng = createMulberry32(getDailySeed(yesterday));
+
+    return Math.floor(ysrng() * (max - min + 1) + min);
+}
+
+function getNextYears(min, max, addedYears) 
+{
+    let nextyear = new Date();
+    nextyear.setFullYear(nextyear.getFullYear() + addedYears * 100);
+
+    let nysrng = createMulberry32(getDailySeed(nextyear));
+
+    return Math.floor(nysrng() * (max - min + 1) + min);
 }

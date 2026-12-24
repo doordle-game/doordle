@@ -25,7 +25,23 @@ initGame();
 async function initGame() {
     await loadEntities();
 
-    correct = entities[randomInt(0, entities.length - 1)];
+    let len = entities.length - 1;
+    let todaysIndex = getRandomInt(0, len);
+
+    if (todaysIndex === getYesterday(0, len)) { //possible??? method of not having the same entity twice in a day?? unfortunately it kinda falls flat as it can have the same entity the day right after so IDK
+        let add = 1;
+        let newIndex;
+        let yesterdayIndex = getYesterday(0, len);
+
+        do {
+            newIndex = getNextYears(0, len, add);
+            add++;
+        } while (newIndex === yesterdayIndex);
+
+        todaysIndex = newIndex;
+    }
+
+    correct = entities[todaysIndex];
 
     setVolumes();
     checkGameCookies();
@@ -58,8 +74,7 @@ function checkGameCookies() {
     }
 }
 
-function startGame() 
-{
+function startGame() {
     document.getElementById("gameContainer").classList.remove("hidden");
     document.getElementById("mainContainer").classList.add("hidden");
 
@@ -99,9 +114,8 @@ function makeGuess(override) {
     guesscounter++;
     acceptGuess(match);
 
-    if (guesscounter == 5 || won) 
-    {
-        setTimeout(endSequence, hasFinished? 0 : 2500);
+    if (guesscounter == 5 || won) {
+        setTimeout(endSequence, hasFinished ? 0 : 2500);
     }
 }
 
@@ -238,8 +252,7 @@ function acceptGuess(match) {
     guessContainer.appendChild(div);
 }
 
-function endSequence() 
-{
+function endSequence() {
     document.getElementById("gameContainer").classList.add("hidden");
     document.getElementById("endContainer").classList.remove("hidden");
 
@@ -308,7 +321,7 @@ function endSequence()
     let dialogue = won ? windialog[randomdialog] : losedialog[randomdialog];
     document.getElementById("lblCringleDialogue").innerHTML = dialogue;
 
-    if(!hasFinished)
+    if (!hasFinished)
         playSfx(sfxWin);
 
     setCookie("totalWins", wins);

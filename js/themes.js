@@ -25,6 +25,7 @@ function applyTheme(value)
         case "5": bg = "#2C1A0Dcc"; fg = "#FFE090"; img = "assets/images/bgBackdoor.png"; icon = "invert(87%) sepia(20%) saturate(965%) hue-rotate(335deg) brightness(105%) contrast(101%)"; iconBG = "invert(9%) sepia(55%) saturate(587%) hue-rotate(343deg) brightness(96%) contrast(96%)"; break;
         case "6": bg = "#4B2151cc"; fg = "#E08EE0"; img = "assets/images/bgGlitch.gif"; icon = "invert(83%) sepia(34%) saturate(991%) hue-rotate(240deg) brightness(91%) contrast(93%)"; iconBG = "invert(15%) sepia(34%) saturate(2300%) hue-rotate(260deg) brightness(88%) contrast(92%)"; break;
         case "7": bg = "#325630cc"; fg = "#D7F4FC"; img = "assets/images/bgCringle.png"; icon = "invert(99%) sepia(59%) saturate(1375%) hue-rotate(172deg) brightness(103%) contrast(98%)"; iconBG = "invert(27%) sepia(11%) saturate(1882%) hue-rotate(69deg) brightness(97%) contrast(87%)"; break;
+        case "8": bg = "#4B1814cc"; fg = "#FFC48C"; img = "https://static.wikitide.net/doorswiki/a/a7/The_Estate_main_lobby.png"; icon = "invert(74%) sepia(47%) saturate(384%) hue-rotate(338deg) brightness(102%) contrast(103%)"; iconBG = "invert(11%) sepia(37%) saturate(1914%) hue-rotate(328deg) brightness(108%) contrast(99%)"; break;
         default: break;
     }
 

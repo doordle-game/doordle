@@ -17,6 +17,12 @@
         "update": "Release",
         "danger": "High",
         "intel": "Low",
+        "colors": [
+            "Black",
+            "Grey",
+            "Purple",
+            "White"
+        ],
         "url": "https://static.wikitide.net/doorswiki/0/08/Rush_render.png"
     },
     {
@@ -35,6 +41,11 @@
         "update": "Release",
         "danger": "High",
         "intel": "Low",
+        "colors": [
+            "White",
+            "Green",
+            "Black"
+        ],
         "url": "https://static.wikitide.net/doorswiki/1/1a/Ambush_sprite.png"
     },
     {
@@ -55,6 +66,13 @@
         "update": "Release",
         "danger": "High",
         "intel": "Unknown",
+        "colors": [
+            "Purple",
+            "Blue",
+            "Pink",
+            "Green",
+            "Yellow"
+        ],
         "url": "https://static.wikitide.net/doorswiki/0/0d/Eyes_render.png"
     },
     {
@@ -75,6 +93,11 @@
         "update": "Release",
         "danger": "High",
         "intel": "Low",
+        "colors": [
+            "Black",
+            "White",
+            "Pink"
+        ],
         "url": "https://static.wikitide.net/doorswiki/5/58/Screech_render.png"
     },
     {
@@ -89,9 +112,15 @@
         ],
         "dmg": "40",
         "iscrux": "Yes",
-        "update": "The Hotel+ Update",
+        "update": "Hotel+ Update",
         "danger": "High",
         "intel": "Mid",
+        "colors": [
+            "Black",
+            "Red",
+            "White",
+            "Brown"
+        ],
         "url": "https://static.wikitide.net/doorswiki/7/73/Dupe_hotel_render.png"
     },
     {
@@ -108,6 +137,9 @@
         "update": "Release",
         "danger": "High",
         "intel": "Low",
+        "colors": [
+            "Blue"
+        ],
         "url": "https://static.wikitide.net/doorswiki/5/51/Halt_render.png"
     },
     {
@@ -123,6 +155,10 @@
         "update": "The Content Update",
         "danger": "Mid",
         "intel": "High",
+        "colors": [
+            "Black",
+            "White"
+        ],
         "url": "https://static.wikitide.net/doorswiki/b/ba/Sally_render.png"
     },
     {
@@ -145,6 +181,10 @@
         "update": "Release",
         "danger": "High",
         "intel": "Unknown",
+        "colors": [
+            "Red",
+            "White"
+        ],
         "url": "https://static.wikitide.net/doorswiki/8/84/Hide_sprite.png"
     },
     {
@@ -164,6 +204,10 @@
         "update": "Release",
         "danger": "None",
         "intel": "Unknown",
+        "colors": [
+            "Black",
+            "White"
+        ],
         "url": "https://static.wikitide.net/doorswiki/3/3a/Jack_sprite.png"
     },
     {
@@ -184,6 +228,10 @@
         "update": "Release",
         "danger": "High",
         "intel": "Unknown",
+        "colors": [
+            "Black",
+            "Green"
+        ],
         "url": "https://static.wikitide.net/doorswiki/c/cf/Timothy_render.png"
     },
     {
@@ -202,6 +250,11 @@
         "update": "The HUNT: First Edition",
         "danger": "High",
         "intel": "Low",
+        "colors": [
+            "White",
+            "Black",
+            "Blue"
+        ],
         "url": "https://static.wikitide.net/doorswiki/f/f6/Dread_sprite.png"
     },
     {
@@ -217,9 +270,13 @@
         ],
         "dmg": "20",
         "iscrux": "No",
-        "update": "The Hotel+ Update",
+        "update": "Hotel+ Update",
         "danger": "High",
         "intel": "Low",
+        "colors": [
+            "Brown",
+            "Green"
+        ],
         "url": "https://static.wikitide.net/doorswiki/9/99/Snare_render.png"
     },
     {
@@ -237,9 +294,12 @@
         ],
         "dmg": "50",
         "iscrux": "Yes",
-        "update": "The Hotel+ Update",
-        "danger": "Unknown",
+        "update": "Hotel+ Update",
+        "danger": "Mid",
         "intel": "Unknown",
+        "colors": [
+            "Black"
+        ],
         "url": "https://static.wikitide.net/doorswiki/e/e2/Void_render.png"
     },
     {
@@ -253,9 +313,14 @@
         ],
         "dmg": "0",
         "iscrux": "No",
-        "update": "The Hotel+ Update",
+        "update": "Hotel+ Update",
         "danger": "None",
         "intel": "High",
+        "colors": [
+            "Red",
+            "Yellow",
+            "Brown"
+        ],
         "url": "https://static.wikitide.net/doorswiki/a/aa/El_Goblino_render.png"
     },
     {
@@ -268,9 +333,14 @@
         ],
         "dmg": "0",
         "iscrux": "No",
-        "update": "The Hotel+ Update",
+        "update": "Hotel+ Update",
         "danger": "None",
         "intel": "High",
+        "colors": [
+            "Black",
+            "Blue",
+            "White"
+        ],
         "url": "https://static.wikitide.net/doorswiki/6/60/Jeff_hotel_render.png"
     },
     {
@@ -283,9 +353,14 @@
         ],
         "dmg": "0",
         "iscrux": "No",
-        "update": "The Hotel+ Update",
+        "update": "Hotel+ Update",
         "danger": "None",
         "intel": "Unknown",
+        "colors": [
+            "White",
+            "Grey",
+            "Yellow"
+        ],
         "url": "https://static.wikitide.net/doorswiki/d/d7/Bob_hotel_render.png"
     },
     {
@@ -300,6 +375,9 @@
         "update": "Release",
         "danger": "None",
         "intel": "Unknown",
+        "colors": [
+            "Black"
+        ],
         "url": "https://static.wikitide.net/doorswiki/8/81/Weirdo_sprite.png"
     },
     {
@@ -316,6 +394,9 @@
         "update": "The Archives Update",
         "danger": "None",
         "intel": "Low",
+        "colors": [
+            "Grey"
+        ],
         "url": "https://static.wikitide.net/doorswiki/d/d4/Portrait_render.png"
     },
     {
@@ -332,6 +413,10 @@
         "update": "Access Granted Update",
         "danger": "High",
         "intel": "High",
+        "colors": [
+            "White",
+            "Green"
+        ],
         "url": "https://static.wikitide.net/doorswiki/f/f8/Charles_render.png"
     },
     {
@@ -355,6 +440,9 @@
         "update": "Release",
         "danger": "None",
         "intel": "High",
+        "colors": [
+            "Blue"
+        ],
         "url": "https://static.wikitide.net/doorswiki/0/02/Moonlight_icon.svg"
     },
     {
@@ -373,9 +461,12 @@
         ],
         "dmg": "0",
         "iscrux": "No",
-        "update": "The Hotel+ Update",
+        "update": "Hotel+ Update",
         "danger": "None",
         "intel": "High",
+        "colors": [
+            "Yellow"
+        ],
         "url": "https://static.wikitide.net/doorswiki/a/a2/Starlight_icon.svg"
     },
     {
@@ -393,6 +484,9 @@
         "update": "Modifiers Update",
         "danger": "Mid",
         "intel": "Unknown",
+        "colors": [
+            "Red"
+        ],
         "url": "https://static.wikitide.net/doorswiki/7/7e/Red_Light_icon.svg"
     },
     {
@@ -409,6 +503,12 @@
         "update": "Release",
         "danger": "High",
         "intel": "Mid",
+        "colors": [
+            "Red",
+            "Orange",
+            "Yellow",
+            "White"
+        ],
         "url": "https://static.wikitide.net/doorswiki/6/67/Figure_render.png"
     },
     {
@@ -423,7 +523,12 @@
         "iscrux": "Yes",
         "update": "Release",
         "danger": "High",
-        "intel": "Mid",
+        "intel": "Unknown",
+        "colors": [
+            "Black",
+            "White",
+            "Red"
+        ],
         "url": "https://static.wikitide.net/doorswiki/9/9e/Seek_render.png"
     },
     {
@@ -435,7 +540,12 @@
         "iscrux": "Yes",
         "update": "The Mines Update",
         "danger": "High",
-        "intel": "Mid",
+        "intel": "Unknown",
+        "colors": [
+            "Black",
+            "White",
+            "Red"
+        ],
         "url": "https://static.wikitide.net/doorswiki/b/b3/NewDamRender.png"
     },
     {
@@ -447,7 +557,12 @@
         "iscrux": "Yes",
         "update": "The Mines Update",
         "danger": "High",
-        "intel": "Mid",
+        "intel": "Low",
+        "colors": [
+            "Black",
+            "White",
+            "Red"
+        ],
         "url": "https://static.wikitide.net/doorswiki/6/62/Seekhandr.png"
     },
     {
@@ -459,7 +574,12 @@
         "iscrux": "Yes",
         "update": "The Mines Update",
         "danger": "High",
-        "intel": "Mid",
+        "intel": "Low",
+        "colors": [
+            "Black",
+            "White",
+            "Red"
+        ],
         "url": "https://static.wikitide.net/doorswiki/e/e0/Sludgey2.png"
     },
     {
@@ -471,7 +591,12 @@
         "iscrux": "Yes",
         "update": "The Mines Update",
         "danger": "High",
-        "intel": "Mid",
+        "intel": "Unknown",
+        "colors": [
+            "Black",
+            "White",
+            "Red"
+        ],
         "url": "https://static.wikitide.net/doorswiki/4/4d/WormRender2.png"
     },
     {
@@ -484,6 +609,12 @@
         "update": "The Mines Update",
         "danger": "High",
         "intel": "Unknown",
+        "colors": [
+            "Beige",
+            "Pink",
+            "White",
+            "Red"
+        ],
         "url": "https://static.wikitide.net/doorswiki/0/0b/Queen_Grumble_render.png"
     },
     {
@@ -496,6 +627,12 @@
         "update": "The Mines Update",
         "danger": "High",
         "intel": "Low",
+        "colors": [
+            "Beige",
+            "Pink",
+            "White",
+            "Red"
+        ],
         "url": "https://static.wikitide.net/doorswiki/3/39/Grumble_render.png"
     },
     {
@@ -512,6 +649,11 @@
         "update": "The Mines Update",
         "danger": "High",
         "intel": "Low",
+        "colors": [
+            "Beige",
+            "Pink",
+            "White"
+        ],
         "url": "https://static.wikitide.net/doorswiki/f/fc/Giggle_render.png"
     },
     {
@@ -526,6 +668,16 @@
         "update": "The Mines Update",
         "danger": "Mid",
         "intel": "Low",
+        "colors": [
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Pink",
+            "White"
+        ],
         "url": "https://static.wikitide.net/doorswiki/8/88/Gloombat_render.png"
     },
     {
@@ -541,6 +693,12 @@
         "update": "The Content Update",
         "danger": "None",
         "intel": "Unknown",
+        "colors": [
+            "Grey",
+            "Pink",
+            "Black",
+            "White"
+        ],
         "url": "https://static.wikitide.net/doorswiki/4/44/Louie_render.png"
     },
     {
@@ -554,6 +712,10 @@
         "update": "The Mines Update",
         "danger": "High",
         "intel": "Hazard",
+        "colors": [
+            "Brown",
+            "Orange"
+        ],
         "url": "https://static.wikitide.net/doorswiki/2/21/Firedamp_render.png"
     },
     {
@@ -566,6 +728,10 @@
         "update": "The HUNT: First Edition",
         "danger": "High",
         "intel": "Low",
+        "colors": [
+            "Red",
+            "Black"
+        ],
         "url": "https://static.wikitide.net/doorswiki/6/64/Haste_sprite.png"
     },
     {
@@ -581,6 +747,11 @@
         "update": "The HUNT: First Edition",
         "danger": "High",
         "intel": "Low",
+        "colors": [
+            "Green",
+            "Red",
+            "White"
+        ],
         "url": "https://static.wikitide.net/doorswiki/3/34/Blitz_sprite.png"
     },
     {
@@ -598,6 +769,10 @@
         "update": "The HUNT: First Edition",
         "danger": "High",
         "intel": "Low",
+        "colors": [
+            "Black",
+            "Red"
+        ],
         "url": "https://static.wikitide.net/doorswiki/9/90/LookmanNew.png"
     },
     {
@@ -611,6 +786,9 @@
         "update": "The HUNT: First Edition",
         "danger": "High",
         "intel": "Hazard",
+        "colors": [
+            "Black"
+        ],
         "url": "https://static.wikitide.net/doorswiki/9/96/VacuumRender2.png"
     },
     {
@@ -623,6 +801,15 @@
         "update": "The Archives Update",
         "danger": "High",
         "intel": "Unknown",
+        "colors": [
+            "Black",
+            "Blue",
+            "White",
+            "Purple",
+            "Yellow",
+            "Brown",
+            "Grey"
+        ],
         "url": "https://static.wikitide.net/doorswiki/7/7d/Honcho_render.png"
     },
     {
@@ -635,6 +822,16 @@
         "update": "The Archives Update",
         "danger": "Mid",
         "intel": "Low",
+        "colors": [
+            "Black",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Pink"
+        ],
         "url": "https://static.wikitide.net/doorswiki/a/a9/ENADRONE.gif"
     },
     {
@@ -647,6 +844,16 @@
         "update": "The Archives Update",
         "danger": "Mid",
         "intel": "Low",
+        "colors": [
+            "Black",
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Pink"
+        ],
         "url": "https://static.wikitide.net/doorswiki/1/1b/Drones_sprite.png"
     },
     {
@@ -659,6 +866,10 @@
         "update": "The Archives Update",
         "danger": "Mid",
         "intel": "Mid",
+        "colors": [
+            "Blue",
+            "Yellow"
+        ],
         "url": "https://static.wikitide.net/doorswiki/a/a4/Forget-Me-Not_render.png"
     },
     {
@@ -671,6 +882,14 @@
         "update": "The Archives Update",
         "danger": "High",
         "intel": "Mechanical",
+        "colors": [
+            "Black",
+            "Grey",
+            "Red",
+            "Yellow",
+            "Green",
+            "Blue"
+        ],
         "url": "https://static.wikitide.net/doorswiki/1/11/Teller_render.png"
     },
     {
@@ -683,6 +902,10 @@
         "update": "The Archives Update",
         "danger": "High",
         "intel": "Low",
+        "colors": [
+            "Red",
+            "White"
+        ],
         "url": "https://static.wikitide.net/doorswiki/b/b6/Bash_sprite.png"
     },
     {
@@ -695,6 +918,10 @@
         "update": "The Archives Update",
         "danger": "High",
         "intel": "Mid",
+        "colors": [
+            "Black",
+            "White"
+        ],
         "url": "https://static.wikitide.net/doorswiki/a/a2/Scribbles_sprite.png"
     },
     {
@@ -709,6 +936,10 @@
         "update": "The Archives Update",
         "danger": "High",
         "intel": "Low",
+        "colors": [
+            "Black",
+            "White"
+        ],
         "url": "https://static.wikitide.net/doorswiki/8/80/Ransom_sprite.png"
     },
     {
@@ -721,6 +952,10 @@
         "update": "The Archives Update",
         "danger": "High",
         "intel": "Mid",
+        "colors": [
+            "Black",
+            "White"
+        ],
         "url": "https://static.wikitide.net/doorswiki/thumb/3/30/Alma_render.png/800px-Alma_render.png"
     },
     {
@@ -733,6 +968,11 @@
         "update": "The Archives Update",
         "danger": "None",
         "intel": "Mechanical",
+        "colors": [
+            "Red",
+            "Green",
+            "Blue"
+        ],
         "url": "https://static.wikitide.net/doorswiki/thumb/a/a3/Fih_render.png/800px-Fih_render.png"
     },
     {
@@ -745,6 +985,10 @@
         "update": "The Archives Update",
         "danger": "High",
         "intel": "Hazard",
+        "colors": [
+            "Blue",
+            "Yellow"
+        ],
         "url": "https://static.wikitide.net/doorswiki/thumb/7/7b/Currents_Render.png/1920px-Currents_Render.png"
     },
     {
@@ -758,9 +1002,14 @@
         ],
         "dmg": "0",
         "iscrux": "No",
-        "update": "The Outdoors Update",
+        "update": "The Great Outdoors",
         "danger": "High",
         "intel": "High",
+        "colors": [
+            "Green",
+            "Pink",
+            "Yellow"
+        ],
         "url": "https://static.wikitide.net/doorswiki/thumb/c/cd/The_World_Lotus_render.png/1920px-The_World_Lotus_render.png"
     },
     {
@@ -770,9 +1019,16 @@
         ],
         "dmg": "Instant Death",
         "iscrux": "No",
-        "update": "The Outdoors Update",
+        "update": "The Great Outdoors",
         "danger": "High",
         "intel": "High",
+        "colors": [
+            "Green",
+            "Pink",
+            "Yellow",
+            "Grey",
+            "Brown"
+        ],
         "url": "https://static.wikitide.net/doorswiki/thumb/8/8d/Bramble_render.png/800px-Bramble_render.png"
     },
     {
@@ -782,9 +1038,15 @@
         ],
         "dmg": "Instant Death",
         "iscrux": "No",
-        "update": "The Outdoors Update",
+        "update": "The Great Outdoors",
         "danger": "High",
         "intel": "Mid",
+        "colors": [
+            "White",
+            "Black",
+            "Green",
+            "Brown"
+        ],
         "url": "https://static.wikitide.net/doorswiki/4/4d/Eyestalk_render.png"
     },
     {
@@ -794,9 +1056,15 @@
         ],
         "dmg": "0",
         "iscrux": "No",
-        "update": "The Outdoors Update",
+        "update": "The Great Outdoors",
         "danger": "High",
         "intel": "Low",
+        "colors": [
+            "Beige",
+            "Green",
+            "Brown",
+            "White"
+        ],
         "url": "https://static.wikitide.net/doorswiki/thumb/3/36/Mandrake_render.png/1024px-Mandrake_render.png"
     },
     {
@@ -806,9 +1074,16 @@
         ],
         "dmg": "Instant Death",
         "iscrux": "Yes",
-        "update": "The Outdoors Update",
+        "update": "The Great Outdoors",
         "danger": "Mid",
         "intel": "High",
+        "colors": [
+            "Brown",
+            "Green",
+            "Yellow",
+            "Black",
+            "Grey"
+        ],
         "url": "https://static.wikitide.net/doorswiki/thumb/5/57/The_Groundskeeper_render.png/800px-The_Groundskeeper_render.png"
     },
     {
@@ -818,9 +1093,12 @@
         ],
         "dmg": "40",
         "iscrux": "No",
-        "update": "The Outdoors Update",
+        "update": "The Great Outdoors",
         "danger": "High",
         "intel": "Low",
+        "colors": [
+            "Yellow"
+        ],
         "url": "https://static.wikitide.net/doorswiki/thumb/4/43/Surge_sprite.png/1024px-Surge_sprite.png"
     },
     {
@@ -830,9 +1108,13 @@
         ],
         "dmg": "Instant Death",
         "iscrux": "No",
-        "update": "The Outdoors Update",
+        "update": "The Great Outdoors",
         "danger": "High",
         "intel": "Low",
+        "colors": [
+            "Grey",
+            "Red"
+        ],
         "url": "https://static.wikitide.net/doorswiki/thumb/8/8c/Monument_render.png/800px-Monument_render.png"
     },
     {
@@ -843,9 +1125,13 @@
         ],
         "dmg": "0",
         "iscrux": "No",
-        "update": "The Outdoors Update",
+        "update": "The Great Outdoors",
         "danger": "None",
         "intel": "Mid",
+        "colors": [
+            "Grey",
+            "White"
+        ],
         "url": "https://static.wikitide.net/doorswiki/thumb/f/fe/Caw_render.png/1024px-Caw_render.png"
     },
     {
@@ -855,9 +1141,14 @@
         ],
         "dmg": "0",
         "iscrux": "No",
-        "update": "The Outdoors Update",
+        "update": "The Great Outdoors",
         "danger": "None",
         "intel": "High",
+        "colors": [
+            "Black",
+            "Purple",
+            "Red"
+        ],
         "url": "https://static.wikitide.net/doorswiki/thumb/9/92/Grampy_render.png/1024px-Grampy_render.png"
     },
     {
@@ -870,6 +1161,11 @@
         "update": "The Archives Update",
         "danger": "High",
         "intel": "High",
+        "colors": [
+            "Grey",
+            "Red",
+            "White"
+        ],
         "url": "https://static.wikitide.net/doorswiki/thumb/9/96/Creak_render.png/400px-Creak_render.png"
     },
     {
@@ -882,6 +1178,10 @@
         "update": "The Archives Update",
         "danger": "High",
         "intel": "Low",
+        "colors": [
+            "Red",
+            "White"
+        ],
         "url": "https://static.wikitide.net/doorswiki/thumb/3/33/MeldRender.png/1920px-MeldRender.png"
     },
     {
@@ -894,6 +1194,11 @@
         "update": "The Archives Update",
         "danger": "None",
         "intel": "High",
+        "colors": [
+            "Black",
+            "White",
+            "Grey"
+        ],
         "url": "https://static.wikitide.net/doorswiki/thumb/b/b3/Cobbler_render.png/1024px-Cobbler_render.png"
     },
     {
@@ -906,6 +1211,10 @@
         "update": "The Archives Update",
         "danger": "High",
         "intel": "Low",
+        "colors": [
+            "Black",
+            "White"
+        ],
         "url": "https://static.wikitide.net/doorswiki/thumb/9/9c/Noise_render.png/800px-Noise_render.png"
     },
     {
@@ -918,6 +1227,10 @@
         "update": "The Archives Update",
         "danger": "High",
         "intel": "Low",
+        "colors": [
+            "Red",
+            "White"
+        ],
         "url": "https://static.wikitide.net/doorswiki/thumb/6/65/Hijack2.png/800px-Hijack2.png"
     },
     {
@@ -930,18 +1243,30 @@
         "update": "The Archives Update",
         "danger": "Mid",
         "intel": "Low",
+        "colors": [
+            "Blue",
+            "Orange",
+            "Green",
+            "Yellow"
+        ],
         "url": "https://static.wikitide.net/doorswiki/thumb/b/b7/Stem_render.png/1024px-Stem_render.png"
     },
     {
         "name": "Crushers",
         "floors": [
-            "The Stairwell"
+            "The Stairwell",
+            "The Candy Vault"
         ],
         "dmg": "Instant Death",
         "iscrux": "No",
         "update": "Access Granted Update",
         "danger": "High",
         "intel": "Hazard",
+        "colors": [
+            "Grey",
+            "Black",
+            "Yellow"
+        ],
         "url": "https://static.wikitide.net/doorswiki/thumb/3/32/Crusher_render.png/1024px-Crusher_render.png"
     },
     {
@@ -952,9 +1277,14 @@
         ],
         "dmg": "Instant Death",
         "iscrux": "Yes",
-        "update": "The Hotel+ Update",
+        "update": "Hotel+ Update",
         "danger": "High",
         "intel": "Low",
+        "colors": [
+            "Red",
+            "Black",
+            "White"
+        ],
         "url": "https://static.wikitide.net/doorswiki/3/3f/A-60_sprite.png"
     },
     {
@@ -965,9 +1295,13 @@
         ],
         "dmg": "90",
         "iscrux": "Yes",
-        "update": "The Hotel+ Update",
+        "update": "Hotel+ Update",
         "danger": "High",
         "intel": "Low",
+        "colors": [
+            "Black",
+            "White"
+        ],
         "url": "https://static.wikitide.net/doorswiki/8/80/Ransom_sprite.png"
     },
     {
@@ -978,9 +1312,17 @@
         ],
         "dmg": "Instant Death",
         "iscrux": "Yes",
-        "update": "The Hotel+ Update",
+        "update": "Hotel+ Update",
         "danger": "High",
         "intel": "Low",
+        "colors": [
+            "White",
+            "Red",
+            "Yellow",
+            "Blue",
+            "Pink",
+            "Green"
+        ],
         "url": "https://static.wikitide.net/doorswiki/f/fb/A-120_sprite.png"
     },
     {
@@ -993,6 +1335,9 @@
         "update": "April Fools 2023 (Super Hard Mode)",
         "danger": "High",
         "intel": "Hazard",
+        "colors": [
+            "Grey"
+        ],
         "url": "https://static.wikitide.net/doorswiki/7/71/EVIL_KEY.png"
     },
     {
@@ -1006,6 +1351,10 @@
         "update": "April Fools 2023 (Super Hard Mode)",
         "danger": "High",
         "intel": "Hazard",
+        "colors": [
+            "Yellow",
+            "Black"
+        ],
         "url": "https://static.wikitide.net/doorswiki/5/56/BANANA_PEEL.png"
     },
     {
@@ -1019,6 +1368,11 @@
         "update": "April Fools 2023 (Super Hard Mode)",
         "danger": "High",
         "intel": "Unknown",
+        "colors": [
+            "White",
+            "Black",
+            "Red"
+        ],
         "url": "https://static.wikitide.net/doorswiki/thumb/0/05/Jeff_the_Killer_render.png/500px-Jeff_the_Killer_render.png"
     },
     {
@@ -1031,7 +1385,11 @@
         "update": "April Fools 2023 (Super Hard Mode)",
         "danger": "Mid",
         "intel": "Unknown",
-        "url": "https://static.wikitide.net/doorswiki/e/e8/GREED_sprite.png"
+        "colors": [
+            "Purple",
+            "White"
+        ],
+        "url": "https://static.wikitide.net/doorswiki/d/d4/Greed_sprite.png"
     },
     {
         "name": "Subspace Tripmine",
@@ -1043,6 +1401,11 @@
         "update": "April Fools 2023 (Super Hard Mode)",
         "danger": "High",
         "intel": "Unknown",
+        "colors": [
+            "Black",
+            "Red",
+            "Pink"
+        ],
         "url": "https://static.wikitide.net/doorswiki/thumb/4/45/Subspace_Tripmine_render.png/400px-Subspace_Tripmine_render.png"
     },
     {
@@ -1054,7 +1417,15 @@
         "iscrux": "Yes",
         "update": "April Fools 2023 (Super Hard Mode)",
         "danger": "High",
-        "intel": "Mid",
+        "intel": "Unknown",
+        "colors": [
+            "Green",
+            "Orange",
+            "Brown",
+            "Black",
+            "White",
+            "Red"
+        ],
         "url": "https://static.wikitide.net/doorswiki/thumb/2/29/Jeep_Seek_render.png/400px-Jeep_Seek_render.png"
     },
     {
@@ -1068,6 +1439,20 @@
         "update": "April Fools 2023 (Super Hard Mode)",
         "danger": "High",
         "intel": "Low",
+        "colors": [
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Pink",
+            "Beige",
+            "Brown",
+            "Grey",
+            "White",
+            "Black"
+        ],
         "url": "https://static.wikitide.net/doorswiki/d/df/Rush_Clones.png"
     },
     {
@@ -1080,6 +1465,10 @@
         "update": "April Fools 2023 (Super Hard Mode)",
         "danger": "None",
         "intel": "Unknown",
+        "colors": [
+            "Black",
+            "White"
+        ],
         "url": "https://static.wikitide.net/doorswiki/0/0e/Soyjack_sprite.png"
     },
     {
@@ -1092,6 +1481,11 @@
         "update": "April Fools 2023 (Super Hard Mode)",
         "danger": "High",
         "intel": "Mid",
+        "colors": [
+            "Yellow",
+            "Blue",
+            "Green"
+        ],
         "url": "https://static.wikitide.net/doorswiki/3/35/Noob_Figure_render.png"
     },
     {
@@ -1104,6 +1498,11 @@
         "update": "April Fools 2023 (Super Hard Mode)",
         "danger": "High",
         "intel": "Mid",
+        "colors": [
+            "Yellow",
+            "Beige",
+            "Blue"
+        ],
         "url": "https://static.wikitide.net/doorswiki/thumb/2/20/Aprilfoolsdoorsfigurejonhdoe.webp/500px-Aprilfoolsdoorsfigurejonhdoe.webp"
     },
     {
@@ -1116,6 +1515,12 @@
         "update": "April Fools 2023 (Super Hard Mode)",
         "danger": "None",
         "intel": "Unknown",
+        "colors": [
+            "Pink",
+            "Black",
+            "White",
+            "Blue"
+        ],
         "url": "https://static.wikitide.net/doorswiki/0/06/Weirdcore_Eye_sprite.png"
     },
     {
@@ -1128,6 +1533,9 @@
         "update": "April Fools 2023 (Super Hard Mode)",
         "danger": "None",
         "intel": "Unknown",
+        "colors": [
+            "Black"
+        ],
         "url": "https://static.wikitide.net/doorswiki/thumb/6/6f/Weirdcore_Void_sprite.png/1024px-Weirdcore_Void_sprite.png"
     },
     {
@@ -1140,6 +1548,10 @@
         "update": "April Fools 2023 (Super Hard Mode)",
         "danger": "None",
         "intel": "Unknown",
+        "colors": [
+            "Brown",
+            "Red"
+        ],
         "url": "https://static.wikitide.net/doorswiki/thumb/e/e7/Chair_Talker_sprite.png/1024px-Chair_Talker_sprite.png"
     },
     {
@@ -1152,6 +1564,9 @@
         "update": "April Fools 2023 (Super Hard Mode)",
         "danger": "None",
         "intel": "Unknown",
+        "colors": [
+            "Yellow"
+        ],
         "url": "https://static.wikitide.net/doorswiki/thumb/0/08/Crying_Girl_sprite.png/1024px-Crying_Girl_sprite.png"
     },
     {
@@ -1164,6 +1579,10 @@
         "update": "April Fools 2023 (Super Hard Mode)",
         "danger": "None",
         "intel": "Unknown",
+        "colors": [
+            "Pink",
+            "Purple"
+        ],
         "url": "https://static.wikitide.net/doorswiki/thumb/7/7f/Pink_Light_sprite.png/1024px-Pink_Light_sprite.png"
     },
     {
@@ -1176,6 +1595,10 @@
         "update": "April Fools 2024 (Retro Mode)",
         "danger": "High",
         "intel": "Low",
+        "colors": [
+            "Red",
+            "White"
+        ],
         "url": "https://static.wikitide.net/doorswiki/thumb/6/6c/Drakobloxxers_render.png/1024px-Drakobloxxers_render.png"
     },
     {
@@ -1188,6 +1611,12 @@
         "update": "April Fools 2024 (Retro Mode)",
         "danger": "High",
         "intel": "Unknown",
+        "colors": [
+            "Black",
+            "Red",
+            "White",
+            "Blue"
+        ],
         "url": "https://static.wikitide.net/doorswiki/0/0b/Seeking_Wall_render.png"
     },
     {
@@ -1200,6 +1629,9 @@
         "update": "April Fools 2024 (Retro Mode)",
         "danger": "None",
         "intel": "Unknown",
+        "colors": [
+            "Red"
+        ],
         "url": "https://static.wikitide.net/doorswiki/b/b5/Retro_Figure_render.png"
     },
     {
@@ -1212,6 +1644,12 @@
         "update": "April Fools 2024 (Retro Mode)",
         "danger": "High",
         "intel": "Low",
+        "colors": [
+            "Black",
+            "Grey",
+            "Purple",
+            "White"
+        ],
         "url": "https://static.wikitide.net/doorswiki/c/c5/Retro_Rush_render.png"
     },
     {
@@ -1224,6 +1662,11 @@
         "update": "April Fools 2024 (Retro Mode)",
         "danger": "High",
         "intel": "Low",
+        "colors": [
+            "White",
+            "Green",
+            "Black"
+        ],
         "url": "https://static.wikitide.net/doorswiki/thumb/e/e6/Retro_Ambush_render.png/920px-Retro_Ambush_render.png"
     },
     {
@@ -1236,6 +1679,13 @@
         "update": "April Fools 2024 (Retro Mode)",
         "danger": "High",
         "intel": "Unknown",
+        "colors": [
+            "Purple",
+            "Blue",
+            "Pink",
+            "Green",
+            "Yellow"
+        ],
         "url": "https://static.wikitide.net/doorswiki/c/c2/Retro_Eyes_render.png"
     },
     {
@@ -1248,6 +1698,11 @@
         "update": "April Fools 2024 (Retro Mode)",
         "danger": "High",
         "intel": "Low",
+        "colors": [
+            "Black",
+            "White",
+            "Red"
+        ],
         "url": "https://static.wikitide.net/doorswiki/d/d4/Retro_Screech_render.png"
     },
     {
@@ -1260,6 +1715,10 @@
         "update": "April Fools 2024 (Retro Mode)",
         "danger": "None",
         "intel": "High",
+        "colors": [
+            "Black",
+            "White"
+        ],
         "url": "https://static.wikitide.net/doorswiki/2/2e/Retro_Jeff_render.png"
     },
     {
@@ -1272,6 +1731,10 @@
         "update": "April Fools 2024 (Retro Mode)",
         "danger": "None",
         "intel": "High",
+        "colors": [
+            "Red",
+            "Brown"
+        ],
         "url": "https://static.wikitide.net/doorswiki/0/05/Retro_El_Goblino_render.png"
     },
     {
@@ -1284,6 +1747,10 @@
         "update": "April Fools 2024 (Retro Mode)",
         "danger": "None",
         "intel": "Unknown",
+        "colors": [
+            "White",
+            "Blue"
+        ],
         "url": "https://static.wikitide.net/doorswiki/3/35/Retro_Bob_render.png"
     },
     {
@@ -1294,9 +1761,13 @@
         ],
         "dmg": "15",
         "iscrux": "Yes",
-        "update": "Halloween 2025",
+        "update": "Trick or Treat 2025",
         "danger": "Mid",
         "intel": "Low",
+        "colors": [
+            "Black",
+            "White"
+        ],
         "url": "https://static.wikitide.net/doorswiki/thumb/1/1c/Treaters_sprite.png/1097px-Treaters_sprite.png"
     },
     {
@@ -1306,9 +1777,17 @@
         ],
         "dmg": "Instant Death",
         "iscrux": "Yes",
-        "update": "Halloween 2025",
+        "update": "Trick or Treat 2025",
         "danger": "Mid",
         "intel": "High",
+        "colors": [
+            "Black",
+            "White",
+            "Green",
+            "Brown",
+            "Yellow",
+            "Grey"
+        ],
         "url": "https://static.wikitide.net/doorswiki/3/35/Grimkeeper_render.png"
     },
     {
@@ -1318,9 +1797,14 @@
         ],
         "dmg": "0",
         "iscrux": "No",
-        "update": "Halloween 2025",
+        "update": "Trick or Treat 2025",
         "danger": "None",
         "intel": "High",
+        "colors": [
+            "Black",
+            "Purple",
+            "Green"
+        ],
         "url": "https://static.wikitide.net/doorswiki/4/41/Witch_Grampy_Erender.png"
     },
     {
@@ -1330,9 +1814,14 @@
         ],
         "dmg": "66",
         "iscrux": "Yes",
-        "update": "Halloween 2025",
+        "update": "Trick or Treat 2025",
         "danger": "Mid",
         "intel": "High",
+        "colors": [
+            "Black",
+            "White",
+            "Pink"
+        ],
         "url": "https://static.wikitide.net/doorswiki/4/48/Princess_Sally_render.png"
     },
     {
@@ -1342,9 +1831,14 @@
         ],
         "dmg": "0",
         "iscrux": "No",
-        "update": "Halloween 2025",
+        "update": "Trick or Treat 2025",
         "danger": "None",
         "intel": "Unknown",
+        "colors": [
+            "Black",
+            "White",
+            "Orange"
+        ],
         "url": "https://static.wikitide.net/doorswiki/3/3b/Jack-o-Lantern_sprite.png"
     },
     {
@@ -1354,9 +1848,14 @@
         ],
         "dmg": "0",
         "iscrux": "No",
-        "update": "Halloween 2025",
+        "update": "Trick or Treat 2025",
         "danger": "None",
         "intel": "Mid",
+        "colors": [
+            "Black",
+            "White",
+            "Purple"
+        ],
         "url": "https://static.wikitide.net/doorswiki/c/c7/Bat_Caw_render.png"
     },
     {
@@ -1366,9 +1865,15 @@
         ],
         "dmg": "Instant Death",
         "iscrux": "Yes",
-        "update": "Halloween 2025",
+        "update": "Trick or Treat 2025",
         "danger": "High",
         "intel": "Low",
+        "colors": [
+            "Orange",
+            "Yellow",
+            "Green",
+            "Brown"
+        ],
         "url": "https://static.wikitide.net/doorswiki/thumb/3/35/Pumpdrake_render.png/1024px-Pumpdrake_render.png"
     },
     {
@@ -1378,9 +1883,14 @@
         ],
         "dmg": "0",
         "iscrux": "No",
-        "update": "Halloween 2025",
+        "update": "Trick or Treat 2025",
         "danger": "High",
         "intel": "High",
+        "colors": [
+            "Green",
+            "Orange",
+            "Brown"
+        ],
         "url": "https://static.wikitide.net/doorswiki/thumb/3/3f/The_World_Pumpkin_Render.png/1280px-The_World_Pumpkin_Render.png"
     },
     {
@@ -1393,6 +1903,12 @@
         "update": "Cringle's Workshop Update",
         "danger": "None",
         "intel": "High",
+        "colors": [
+            "Green",
+            "White",
+            "Yellow",
+            "Red"
+        ],
         "url": "https://static.wikitide.net/doorswiki/thumb/a/aa/Cringle_render.png/806px-Cringle_render.png"
     },
     {
@@ -1405,6 +1921,10 @@
         "update": "Cringle's Workshop Update",
         "danger": "High",
         "intel": "Low",
+        "colors": [
+            "Blue",
+            "Black"
+        ],
         "url": "https://static.wikitide.net/doorswiki/6/69/Frozen_Ambush_sprite.png"
     },
     {
@@ -1417,6 +1937,12 @@
         "update": "Cringle's Workshop Update",
         "danger": "High",
         "intel": "Mid",
+        "colors": [
+            "Blue",
+            "Yellow",
+            "Red",
+            "White"
+        ],
         "url": "https://static.wikitide.net/doorswiki/thumb/d/d0/Krampus_Figure_render.png/781px-Krampus_Figure_render.png"
     },
     {
@@ -1429,6 +1955,14 @@
         "update": "Cringle's Workshop Update",
         "danger": "High",
         "intel": "Low",
+        "colors": [
+            "Blue",
+            "White",
+            "Black",
+            "Red",
+            "Pink",
+            "Orange"
+        ],
         "url": "https://static.wikitide.net/doorswiki/thumb/e/ea/Subzero_Screech_render.png/1024px-Subzero_Screech_render.png"
     },
     {
@@ -1440,7 +1974,11 @@
         "iscrux": "No",
         "update": "Cringle's Workshop Update",
         "danger": "None",
-        "intel": "Mid",
+        "intel": "Unknown",
+        "colors": [
+            "Blue",
+            "White"
+        ],
         "url": "https://static.wikitide.net/doorswiki/thumb/0/09/Snow_Seek_render.png/1024px-Snow_Seek_render.png"
     },
     {
@@ -1453,6 +1991,20 @@
         "update": "Chaos Mode Update",
         "danger": "Mid",
         "intel": "Unknown",
+        "colors": [
+            "Red",
+            "Orange",
+            "Yellow",
+            "Green",
+            "Blue",
+            "Purple",
+            "Pink",
+            "Beige",
+            "Brown",
+            "Grey",
+            "White",
+            "Black"
+        ],
         "url": "https://static.wikitide.net/doorswiki/thumb/d/d6/ChatIcon.png/100px-ChatIcon.png"
     },
     {
@@ -1465,6 +2017,12 @@
         "update": "April Fools 2026 (Rush Mode)",
         "danger": "None",
         "intel": "High",
+        "colors": [
+            "Black",
+            "Grey",
+            "Purple",
+            "White"
+        ],
         "url": "https://static.wikitide.net/doorswiki/thumb/b/b1/Rushing_Light_sprite.png/400px-Rushing_Light_sprite.png"
     },
     {
@@ -1477,6 +2035,12 @@
         "update": "April Fools 2026 (Rush Mode)",
         "danger": "High",
         "intel": "Mid",
+        "colors": [
+            "Black",
+            "Grey",
+            "Purple",
+            "White"
+        ],
         "url": "https://static.wikitide.net/doorswiki/thumb/0/09/RushFullTransparent.png/1171px-RushFullTransparent.png"
     },
     {
@@ -1488,7 +2052,14 @@
         "iscrux": "Yes",
         "update": "April Fools 2026 (Rush Mode)",
         "danger": "High",
-        "intel": "Mid",
+        "intel": "Unknown",
+        "colors": [
+            "Black",
+            "Grey",
+            "Purple",
+            "White",
+            "Red"
+        ],
         "url": "https://static.wikitide.net/doorswiki/thumb/0/09/RushFullTransparent.png/1171px-RushFullTransparent.png"
     },
     {
@@ -1501,6 +2072,12 @@
         "update": "April Fools 2026 (Rush Mode)",
         "danger": "High",
         "intel": "Low",
+        "colors": [
+            "Black",
+            "Grey",
+            "Purple",
+            "White"
+        ],
         "url": "https://static.wikitide.net/doorswiki/thumb/0/09/RushFullTransparent.png/1171px-RushFullTransparent.png"
     },
     {
@@ -1513,6 +2090,11 @@
         "update": "April Fools 2026 (Rush Mode)",
         "danger": "High",
         "intel": "Unknown",
+        "colors": [
+            "Black",
+            "Purple",
+            "White"
+        ],
         "url": "https://static.wikitide.net/doorswiki/thumb/5/5c/Rush_Eyes_sprite.png/1198px-Rush_Eyes_sprite.png"
     },
     {
@@ -1525,6 +2107,12 @@
         "update": "April Fools 2026 (Rush Mode)",
         "danger": "High",
         "intel": "Low",
+        "colors": [
+            "Black",
+            "Grey",
+            "Purple",
+            "White"
+        ],
         "url": "https://static.wikitide.net/doorswiki/thumb/d/d9/Rush_Screech_render.png/1024px-Rush_Screech_render.png"
     },
     {
@@ -1537,6 +2125,11 @@
         "update": "April Fools 2026 (Rush Mode)",
         "danger": "High",
         "intel": "Low",
+        "colors": [
+            "Black",
+            "Blue",
+            "White"
+        ],
         "url": "https://static.wikitide.net/doorswiki/thumb/0/03/Rush_Halt_render.png/1022px-Rush_Halt_render.png"
     },
     {
@@ -1549,6 +2142,12 @@
         "update": "April Fools 2026 (Rush Mode)",
         "danger": "High",
         "intel": "Mid",
+        "colors": [
+            "Black",
+            "Grey",
+            "Purple",
+            "White"
+        ],
         "url": "https://static.wikitide.net/doorswiki/thumb/b/b3/Rush_Dupe_render.png/718px-Rush_Dupe_render.png"
     },
     {
@@ -1561,6 +2160,12 @@
         "update": "April Fools 2026 (Rush Mode)",
         "danger": "Mid",
         "intel": "High",
+        "colors": [
+            "Black",
+            "Grey",
+            "Purple",
+            "White"
+        ],
         "url": "https://static.wikitide.net/doorswiki/thumb/e/e0/Rush_Sally_render.png/901px-Rush_Sally_render.png"
     },
     {
@@ -1573,6 +2178,12 @@
         "update": "April Fools 2026 (Rush Mode)",
         "danger": "High",
         "intel": "Unknown",
+        "colors": [
+            "Black",
+            "Grey",
+            "Purple",
+            "White"
+        ],
         "url": "https://static.wikitide.net/doorswiki/thumb/a/a5/Rush_Timothy_sprite.png/1024px-Rush_Timothy_sprite.png"
     },
     {
@@ -1585,6 +2196,11 @@
         "update": "April Fools 2026 (Rush Mode)",
         "danger": "High",
         "intel": "Low",
+        "colors": [
+            "Grey",
+            "Purple",
+            "White"
+        ],
         "url": "https://static.wikitide.net/doorswiki/5/52/Rush_Dread_sprite.png"
     },
     {
@@ -1597,6 +2213,12 @@
         "update": "April Fools 2026 (Rush Mode)",
         "danger": "High",
         "intel": "Low",
+        "colors": [
+            "Black",
+            "White",
+            "Green",
+            "Red"
+        ],
         "url": "https://static.wikitide.net/doorswiki/thumb/7/75/Rush_Blitz_sprite.png/1024px-Rush_Blitz_sprite.png"
     },
     {
@@ -1609,6 +2231,12 @@
         "update": "April Fools 2026 (Rush Mode)",
         "danger": "High",
         "intel": "Low",
+        "colors": [
+            "Black",
+            "Grey",
+            "Purple",
+            "White"
+        ],
         "url": "https://static.wikitide.net/doorswiki/thumb/d/db/Rush_Lookman_sprite.png/602px-Rush_Lookman_sprite.png"
     },
     {
@@ -1621,6 +2249,12 @@
         "update": "April Fools 2026 (Rush Mode)",
         "danger": "None",
         "intel": "Unknown",
+        "colors": [
+            "Black",
+            "Grey",
+            "Purple",
+            "White"
+        ],
         "url": "https://static.wikitide.net/doorswiki/5/58/Rush_Jack_sprite.png"
     },
     {
@@ -1633,6 +2267,10 @@
         "update": "The Candy Vault Update",
         "danger": "None",
         "intel": "Low",
+        "colors": [
+            "Green",
+            "Grey"
+        ],
         "url": "https://static.wikitide.net/doorswiki/thumb/c/c0/Weaveling_render.png/1242px-Weaveling_render.png"
     },
     {
@@ -1645,6 +2283,12 @@
         "update": "The Candy Vault Update",
         "danger": "Mid",
         "intel": "Unknown",
+        "colors": [
+            "Black",
+            "White",
+            "Grey",
+            "Pink"
+        ],
         "url": "https://static.wikitide.net/doorswiki/thumb/c/c8/SockerRender2.png/967px-SockerRender2.png"
     },
     {
@@ -1657,6 +2301,10 @@
         "update": "The Candy Vault Update",
         "danger": "None",
         "intel": "High",
+        "colors": [
+            "Black",
+            "White"
+        ],
         "url": "https://static.wikitide.net/doorswiki/thumb/c/c6/LilTreatRender.png/666px-LilTreatRender.png"
     },
     {
@@ -1669,6 +2317,13 @@
         "update": "The Candy Vault Update",
         "danger": "High",
         "intel": "High",
+        "colors": [
+            "Grey",
+            "Red",
+            "White",
+            "Black",
+            "Yellow"
+        ],
         "url": "https://static.wikitide.net/doorswiki/thumb/7/7a/SirAbeRender.png/830px-SirAbeRender.png"
     },
     {
@@ -1681,6 +2336,10 @@
         "update": "The Candy Vault Update",
         "danger": "None",
         "intel": "Unknown",
+        "colors": [
+            "Black",
+            "Yellow"
+        ],
         "url": "https://static.wikitide.net/doorswiki/thumb/d/d9/CandyVault_PortraitRender.png/850px-CandyVault_PortraitRender.png"
     },
     {
@@ -1693,6 +2352,11 @@
         "update": "The Candy Vault Update",
         "danger": "None",
         "intel": "High",
+        "colors": [
+            "Black",
+            "White",
+            "Grey"
+        ],
         "url": "https://static.wikitide.net/doorswiki/thumb/d/d8/Chef_Cobbler_render.png/500px-Chef_Cobbler_render.png"
     },
     {
@@ -1705,6 +2369,9 @@
         "update": "The Candy Vault Update",
         "danger": "None",
         "intel": "High",
+        "colors": [
+            "Green"
+        ],
         "url": "https://static.wikitide.net/doorswiki/thumb/5/5f/Gween_Cringle_render.png/809px-Gween_Cringle_render.png"
     },
     {
@@ -1717,6 +2384,15 @@
         "update": "The Candy Vault Update",
         "danger": "High",
         "intel": "Mid",
+        "colors": [
+            "Black",
+            "White",
+            "Blue",
+            "Yellow",
+            "Red",
+            "Purple",
+            "Green"
+        ],
         "url": "https://static.wikitide.net/doorswiki/e/ef/Maid_Alma2.webp"
     },
     {
@@ -1729,6 +2405,12 @@
         "update": "The Candy Vault Update",
         "danger": "None",
         "intel": "High",
+        "colors": [
+            "Black",
+            "White",
+            "Grey",
+            "Brown"
+        ],
         "url": "https://static.wikitide.net/doorswiki/thumb/5/5d/Honcho_Butler_render.png/499px-Honcho_Butler_render.png"
     },
     {
@@ -1741,6 +2423,11 @@
         "update": "The Candy Vault Update",
         "danger": "Mid",
         "intel": "Low",
+        "colors": [
+            "Orange",
+            "White",
+            "Yellow"
+        ],
         "url": "https://static.wikitide.net/doorswiki/thumb/a/ae/CarvedLifeStem.png/1054px-CarvedLifeStem.png"
     },
     {
@@ -1753,6 +2440,10 @@
         "update": "The Candy Vault Update",
         "danger": "High",
         "intel": "Low",
+        "colors": [
+            "Black",
+            "White"
+        ],
         "url": "https://static.wikitide.net/doorswiki/thumb/1/15/NoiseHalloween26_render.png/819px-NoiseHalloween26_render.png"
     },
     {
@@ -1765,6 +2456,10 @@
         "update": "The Candy Vault Update",
         "danger": "High",
         "intel": "Low",
+        "colors": [
+            "Red",
+            "White"
+        ],
         "url": "https://static.wikitide.net/doorswiki/f/f3/SadakoHijack.png"
     },
     {
@@ -1777,6 +2472,12 @@
         "update": "The Candy Vault Update",
         "danger": "None",
         "intel": "High",
+        "colors": [
+            "Brown",
+            "White",
+            "Yellow",
+            "Black"
+        ],
         "url": "https://static.wikitide.net/doorswiki/thumb/e/e2/Healed_Groundskeeper_render.png/598px-Healed_Groundskeeper_render.png"
     },
     {
@@ -1789,6 +2490,11 @@
         "update": "The Candy Vault Update",
         "danger": "None",
         "intel": "High",
+        "colors": [
+            "Black",
+            "White",
+            "Red"
+        ],
         "url": "https://static.wikitide.net/doorswiki/thumb/5/59/Scarfed_Sally_render.png/748px-Scarfed_Sally_render.png"
     },
     {
@@ -1801,10 +2507,15 @@
         "update": "The Candy Vault Update",
         "danger": "None",
         "intel": "High",
+        "colors": [
+            "Black",
+            "Purple",
+            "Yellow"
+        ],
         "url": "https://static.wikitide.net/doorswiki/e/ed/Scarfless_Grampy_Erender.png"
     },
     {
-        "name": "Glitch",
+        "name": "Glitch / .SELF",
         "floors": [
             "The Hotel",
             "The Mines",
@@ -1829,6 +2540,10 @@
         "update": "Release",
         "danger": "None",
         "intel": "High",
+        "colors": [
+            "Purple",
+            "Black"
+        ],
         "url": "https://static.wikitide.net/doorswiki/thumb/8/8b/Glitch_render.png/619px-Glitch_render.png"
     },
     {
@@ -1854,6 +2569,15 @@
         "update": "The Content Update",
         "danger": "High",
         "intel": "Low",
+        "colors": [
+            "Grey",
+            "White",
+            "Red",
+            "Yellow",
+            "Blue",
+            "Pink",
+            "Green"
+        ],
         "url": "https://static.wikitide.net/doorswiki/c/cc/RNIUSHCg%3D%3D_sprite.png"
     },
     {
@@ -1879,6 +2603,14 @@
         "update": "The Content Update",
         "danger": "High",
         "intel": "Low",
+        "colors": [
+            "Red",
+            "White",
+            "Yellow",
+            "Blue",
+            "Pink",
+            "Green"
+        ],
         "url": "https://static.wikitide.net/doorswiki/8/84/AR0xMBUSH_sprite.png"
     },
     {
@@ -1899,11 +2631,16 @@
             "The Rooms",
             "The Candy Vault"
         ],
-        "dmg": 44,
+        "dmg": "44",
         "iscrux": "No",
         "update": "The Content Update",
         "danger": "High",
         "intel": "Low",
+        "colors": [
+            "Black",
+            "Pink",
+            "Purple"
+        ],
         "url": "https://static.wikitide.net/doorswiki/thumb/2/2a/SCJVEREECH_render.png/990px-SCJVEREECH_render.png"
     }
 ]

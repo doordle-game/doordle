@@ -1,0 +1,1909 @@
+[
+    {
+        "name": "Rush",
+        "floors": [
+            "The Hotel",
+            "The Mines",
+            "Battle Mode",
+            "Chaos Mode",
+            "Daily Runs",
+            "Hotel-",
+            "Super Hard Mode",
+            "Trick or Treat",
+            "Rush Mode"
+        ],
+        "dmg": "125",
+        "iscrux": "Yes",
+        "update": "Release",
+        "danger": "High",
+        "intel": "Low",
+        "url": "https://static.wikitide.net/doorswiki/0/08/Rush_render.png"
+    },
+    {
+        "name": "Ambush",
+        "floors": [
+            "The Hotel",
+            "The Mines",
+            "Battle Mode",
+            "Chaos Mode",
+            "Daily Runs",
+            "Hotel-",
+            "Super Hard Mode"
+        ],
+        "dmg": "100",
+        "iscrux": "Yes",
+        "update": "Release",
+        "danger": "High",
+        "intel": "Low",
+        "url": "https://static.wikitide.net/doorswiki/1/1a/Ambush_sprite.png"
+    },
+    {
+        "name": "Eyes",
+        "floors": [
+            "The Hotel",
+            "The Mines",
+            "Battle Mode",
+            "Chaos Mode",
+            "Daily Runs",
+            "Hotel-",
+            "Super Hard Mode",
+            "Trick or Treat",
+            "The Candy Vault"
+        ],
+        "dmg": "10",
+        "iscrux": "Yes",
+        "update": "Release",
+        "danger": "High",
+        "intel": "Unknown",
+        "url": "https://static.wikitide.net/doorswiki/0/0d/Eyes_render.png"
+    },
+    {
+        "name": "Screech",
+        "floors": [
+            "The Hotel",
+            "The Mines",
+            "Battle Mode",
+            "Chaos Mode",
+            "Daily Runs",
+            "Hotel-",
+            "Super Hard Mode",
+            "Trick or Treat",
+            "The Candy Vault"
+        ],
+        "dmg": "40",
+        "iscrux": "Yes",
+        "update": "Release",
+        "danger": "High",
+        "intel": "Low",
+        "url": "https://static.wikitide.net/doorswiki/5/58/Screech_render.png"
+    },
+    {
+        "name": "Dupe",
+        "floors": [
+            "The Hotel",
+            "The Mines",
+            "Battle Mode",
+            "Chaos Mode",
+            "Daily Runs",
+            "Trick or Treat"
+        ],
+        "dmg": "40",
+        "iscrux": "Yes",
+        "update": "The Hotel+ Update",
+        "danger": "High",
+        "intel": "Mid",
+        "url": "https://static.wikitide.net/doorswiki/7/73/Dupe_hotel_render.png"
+    },
+    {
+        "name": "Halt",
+        "floors": [
+            "The Hotel",
+            "The Mines",
+            "Chaos Mode",
+            "Daily Runs",
+            "Hotel-"
+        ],
+        "dmg": "60",
+        "iscrux": "Yes",
+        "update": "Release",
+        "danger": "High",
+        "intel": "Low",
+        "url": "https://static.wikitide.net/doorswiki/5/51/Halt_render.png"
+    },
+    {
+        "name": "Sally",
+        "floors": [
+            "The Hotel",
+            "Chaos Mode",
+            "Daily Runs",
+            "Hotel-"
+        ],
+        "dmg": "33",
+        "iscrux": "Yes",
+        "update": "The Content Update",
+        "danger": "Mid",
+        "intel": "High",
+        "url": "https://static.wikitide.net/doorswiki/b/ba/Sally_render.png"
+    },
+    {
+        "name": "Hide",
+        "floors": [
+            "The Hotel",
+            "The Mines",
+            "Battle Mode",
+            "Chaos Mode",
+            "Daily Runs",
+            "Hotel-",
+            "Super Hard Mode",
+            "Trick or Treat",
+            "Cringle's Workshop",
+            "Rush Mode",
+            "The Candy Vault"
+        ],
+        "dmg": "40",
+        "iscrux": "Yes",
+        "update": "Release",
+        "danger": "High",
+        "intel": "Unknown",
+        "url": "https://static.wikitide.net/doorswiki/8/84/Hide_sprite.png"
+    },
+    {
+        "name": "Jack",
+        "floors": [
+            "The Hotel",
+            "The Mines",
+            "Battle Mode",
+            "Chaos Mode",
+            "Daily Runs",
+            "Hotel-",
+            "Cringle's Workshop",
+            "The Candy Vault"
+        ],
+        "dmg": "0",
+        "iscrux": "No",
+        "update": "Release",
+        "danger": "None",
+        "intel": "Unknown",
+        "url": "https://static.wikitide.net/doorswiki/3/3a/Jack_sprite.png"
+    },
+    {
+        "name": "Timothy",
+        "floors": [
+            "The Hotel",
+            "The Mines",
+            "Chaos Mode",
+            "Daily Runs",
+            "Hotel-",
+            "Super Hard Mode",
+            "Trick or Treat",
+            "Cringle's Workshop",
+            "The Candy Vault"
+        ],
+        "dmg": "5",
+        "iscrux": "Yes",
+        "update": "Release",
+        "danger": "High",
+        "intel": "Unknown",
+        "url": "https://static.wikitide.net/doorswiki/c/cf/Timothy_render.png"
+    },
+    {
+        "name": "Dread",
+        "floors": [
+            "The Hotel",
+            "The Mines",
+            "Battle Mode",
+            "Chaos Mode",
+            "Daily Runs",
+            "Trick or Treat",
+            "Cringle's Workshop"
+        ],
+        "dmg": "Instant Death",
+        "iscrux": "Yes",
+        "update": "The HUNT: First Edition",
+        "danger": "High",
+        "intel": "Low",
+        "url": "https://static.wikitide.net/doorswiki/f/f6/Dread_sprite.png"
+    },
+    {
+        "name": "Snare",
+        "floors": [
+            "The Hotel",
+            "The Outdoors",
+            "Battle Mode",
+            "Chaos Mode",
+            "Daily Runs",
+            "Trick or Treat",
+            "The Candy Vault"
+        ],
+        "dmg": "20",
+        "iscrux": "No",
+        "update": "The Hotel+ Update",
+        "danger": "High",
+        "intel": "Low",
+        "url": "https://static.wikitide.net/doorswiki/9/99/Snare_render.png"
+    },
+    {
+        "name": "Void",
+        "floors": [
+            "The Hotel",
+            "The Mines",
+            "Battle Mode",
+            "Chaos Mode",
+            "Daily Runs",
+            "Super Hard Mode",
+            "Trick or Treat",
+            "Rush Mode",
+            "The Candy Vault"
+        ],
+        "dmg": "50",
+        "iscrux": "Yes",
+        "update": "The Hotel+ Update",
+        "danger": "Unknown",
+        "intel": "Unknown",
+        "url": "https://static.wikitide.net/doorswiki/e/e2/Void_render.png"
+    },
+    {
+        "name": "El Goblino",
+        "floors": [
+            "The Hotel",
+            "The Mines",
+            "Chaos Mode",
+            "Super Hard Mode",
+            "The Candy Vault"
+        ],
+        "dmg": "0",
+        "iscrux": "No",
+        "update": "The Hotel+ Update",
+        "danger": "None",
+        "intel": "High",
+        "url": "https://static.wikitide.net/doorswiki/a/aa/El_Goblino_render.png"
+    },
+    {
+        "name": "Jeff",
+        "floors": [
+            "The Hotel",
+            "The Mines",
+            "Chaos Mode",
+            "Super Hard Mode"
+        ],
+        "dmg": "0",
+        "iscrux": "No",
+        "update": "The Hotel+ Update",
+        "danger": "None",
+        "intel": "High",
+        "url": "https://static.wikitide.net/doorswiki/6/60/Jeff_hotel_render.png"
+    },
+    {
+        "name": "Bob",
+        "floors": [
+            "The Hotel",
+            "The Mines",
+            "Chaos Mode",
+            "Super Hard Mode"
+        ],
+        "dmg": "0",
+        "iscrux": "No",
+        "update": "The Hotel+ Update",
+        "danger": "None",
+        "intel": "Unknown",
+        "url": "https://static.wikitide.net/doorswiki/d/d7/Bob_hotel_render.png"
+    },
+    {
+        "name": "Weirdo",
+        "floors": [
+            "The Hotel",
+            "The Mines",
+            "Hotel-"
+        ],
+        "dmg": "0",
+        "iscrux": "No",
+        "update": "Release",
+        "danger": "None",
+        "intel": "Unknown",
+        "url": "https://static.wikitide.net/doorswiki/8/81/Weirdo_sprite.png"
+    },
+    {
+        "name": "Portrait",
+        "floors": [
+            "The Hotel",
+            "The Mines",
+            "The Archives",
+            "The Outdoors",
+            "The Stairwell"
+        ],
+        "dmg": "0",
+        "iscrux": "Yes",
+        "update": "The Archives Update",
+        "danger": "None",
+        "intel": "Low",
+        "url": "https://static.wikitide.net/doorswiki/d/d4/Portrait_render.png"
+    },
+    {
+        "name": "Charles",
+        "floors": [
+            "The Hotel",
+            "The Mines",
+            "The Archives",
+            "The Outdoors",
+            "The Stairwell"
+        ],
+        "dmg": "40",
+        "iscrux": "Yes",
+        "update": "Access Granted Update",
+        "danger": "High",
+        "intel": "High",
+        "url": "https://static.wikitide.net/doorswiki/f/f8/Charles_render.png"
+    },
+    {
+        "name": "Moonlight",
+        "floors": [
+            "The Hotel",
+            "The Mines",
+            "Battle Mode",
+            "Chaos Mode",
+            "Daily Runs",
+            "Hotel-",
+            "Super Hard Mode",
+            "Retro Mode",
+            "Trick or Treat",
+            "Cringle's Workshop",
+            "Rush Mode",
+            "The Candy Vault"
+        ],
+        "dmg": "0",
+        "iscrux": "No",
+        "update": "Release",
+        "danger": "None",
+        "intel": "High",
+        "url": "https://static.wikitide.net/doorswiki/0/02/Moonlight_icon.svg"
+    },
+    {
+        "name": "Starlight",
+        "floors": [
+            "The Hotel",
+            "The Mines",
+            "The Backdoor",
+            "The Archives",
+            "The Outdoors",
+            "The Stairwell",
+            "Super Hard Mode",
+            "Trick or Treat",
+            "The Rooms",
+            "The Candy Vault"
+        ],
+        "dmg": "0",
+        "iscrux": "No",
+        "update": "The Hotel+ Update",
+        "danger": "None",
+        "intel": "High",
+        "url": "https://static.wikitide.net/doorswiki/a/a2/Starlight_icon.svg"
+    },
+    {
+        "name": "Red Light",
+        "floors": [
+            "The Hotel",
+            "The Mines",
+            "Chaos Mode",
+            "Daily Runs",
+            "Super Hard Mode",
+            "Cringle's Workshop"
+        ],
+        "dmg": "0",
+        "iscrux": "No",
+        "update": "Modifiers Update",
+        "danger": "Mid",
+        "intel": "Unknown",
+        "url": "https://static.wikitide.net/doorswiki/7/7e/Red_Light_icon.svg"
+    },
+    {
+        "name": "The Figure",
+        "floors": [
+            "The Hotel",
+            "The Mines",
+            "Chaos Mode",
+            "Daily Runs",
+            "Hotel-"
+        ],
+        "dmg": "Instant Death",
+        "iscrux": "Yes",
+        "update": "Release",
+        "danger": "High",
+        "intel": "Mid",
+        "url": "https://static.wikitide.net/doorswiki/6/67/Figure_render.png"
+    },
+    {
+        "name": "Seek",
+        "floors": [
+            "The Hotel",
+            "The Mines",
+            "Chaos Mode",
+            "Hotel-"
+        ],
+        "dmg": "Instant Death",
+        "iscrux": "Yes",
+        "update": "Release",
+        "danger": "High",
+        "intel": "Mid",
+        "url": "https://static.wikitide.net/doorswiki/9/9e/Seek_render.png"
+    },
+    {
+        "name": "Dam Seek",
+        "floors": [
+            "The Mines"
+        ],
+        "dmg": "5",
+        "iscrux": "Yes",
+        "update": "The Mines Update",
+        "danger": "High",
+        "intel": "Mid",
+        "url": "https://static.wikitide.net/doorswiki/b/b3/NewDamRender.png"
+    },
+    {
+        "name": "Dam Seek Hands",
+        "floors": [
+            "The Mines"
+        ],
+        "dmg": "20",
+        "iscrux": "Yes",
+        "update": "The Mines Update",
+        "danger": "High",
+        "intel": "Mid",
+        "url": "https://static.wikitide.net/doorswiki/6/62/Seekhandr.png"
+    },
+    {
+        "name": "Dam Seek Sludge",
+        "floors": [
+            "The Mines"
+        ],
+        "dmg": "Instant Death",
+        "iscrux": "Yes",
+        "update": "The Mines Update",
+        "danger": "High",
+        "intel": "Mid",
+        "url": "https://static.wikitide.net/doorswiki/e/e0/Sludgey2.png"
+    },
+    {
+        "name": "Dam Seek Worm",
+        "floors": [
+            "The Mines"
+        ],
+        "dmg": "Instant Death",
+        "iscrux": "Yes",
+        "update": "The Mines Update",
+        "danger": "High",
+        "intel": "Mid",
+        "url": "https://static.wikitide.net/doorswiki/4/4d/WormRender2.png"
+    },
+    {
+        "name": "Queen Grumble",
+        "floors": [
+            "The Mines"
+        ],
+        "dmg": "Instant Death",
+        "iscrux": "Yes",
+        "update": "The Mines Update",
+        "danger": "High",
+        "intel": "Unknown",
+        "url": "https://static.wikitide.net/doorswiki/0/0b/Queen_Grumble_render.png"
+    },
+    {
+        "name": "Grumble",
+        "floors": [
+            "The Mines"
+        ],
+        "dmg": "50",
+        "iscrux": "Yes",
+        "update": "The Mines Update",
+        "danger": "High",
+        "intel": "Low",
+        "url": "https://static.wikitide.net/doorswiki/3/39/Grumble_render.png"
+    },
+    {
+        "name": "Giggle",
+        "floors": [
+            "The Mines",
+            "Battle Mode",
+            "Chaos Mode",
+            "Daily Runs",
+            "The Candy Vault"
+        ],
+        "dmg": "10",
+        "iscrux": "Yes",
+        "update": "The Mines Update",
+        "danger": "High",
+        "intel": "Low",
+        "url": "https://static.wikitide.net/doorswiki/f/fc/Giggle_render.png"
+    },
+    {
+        "name": "Gloombat",
+        "floors": [
+            "The Mines",
+            "Chaos Mode",
+            "Daily Runs"
+        ],
+        "dmg": "14",
+        "iscrux": "Yes",
+        "update": "The Mines Update",
+        "danger": "Mid",
+        "intel": "Low",
+        "url": "https://static.wikitide.net/doorswiki/8/88/Gloombat_render.png"
+    },
+    {
+        "name": "Louie",
+        "floors": [
+            "The Mines",
+            "Chaos Mode",
+            "Daily Runs",
+            "Rush Mode"
+        ],
+        "dmg": "0",
+        "iscrux": "Yes",
+        "update": "The Content Update",
+        "danger": "None",
+        "intel": "Unknown",
+        "url": "https://static.wikitide.net/doorswiki/4/44/Louie_render.png"
+    },
+    {
+        "name": "Firedamp",
+        "floors": [
+            "The Mines",
+            "Daily Runs"
+        ],
+        "dmg": "Instant Death",
+        "iscrux": "No",
+        "update": "The Mines Update",
+        "danger": "High",
+        "intel": "Hazard",
+        "url": "https://static.wikitide.net/doorswiki/2/21/Firedamp_render.png"
+    },
+    {
+        "name": "Haste",
+        "floors": [
+            "The Backdoor"
+        ],
+        "dmg": "Instant Death",
+        "iscrux": "Yes",
+        "update": "The HUNT: First Edition",
+        "danger": "High",
+        "intel": "Low",
+        "url": "https://static.wikitide.net/doorswiki/6/64/Haste_sprite.png"
+    },
+    {
+        "name": "Blitz",
+        "floors": [
+            "The Backdoor",
+            "Battle Mode",
+            "Chaos Mode",
+            "Daily Runs"
+        ],
+        "dmg": "100",
+        "iscrux": "Yes",
+        "update": "The HUNT: First Edition",
+        "danger": "High",
+        "intel": "Low",
+        "url": "https://static.wikitide.net/doorswiki/3/34/Blitz_sprite.png"
+    },
+    {
+        "name": "Lookman",
+        "floors": [
+            "The Backdoor",
+            "Battle Mode",
+            "Chaos Mode",
+            "Daily Runs",
+            "Trick or Treat",
+            "The Candy Vault"
+        ],
+        "dmg": "20",
+        "iscrux": "Yes",
+        "update": "The HUNT: First Edition",
+        "danger": "High",
+        "intel": "Low",
+        "url": "https://static.wikitide.net/doorswiki/9/90/LookmanNew.png"
+    },
+    {
+        "name": "The Vacuum",
+        "floors": [
+            "The Backdoor",
+            "Daily Runs"
+        ],
+        "dmg": "Instant Death",
+        "iscrux": "No",
+        "update": "The HUNT: First Edition",
+        "danger": "High",
+        "intel": "Hazard",
+        "url": "https://static.wikitide.net/doorswiki/9/96/VacuumRender2.png"
+    },
+    {
+        "name": "Honcho",
+        "floors": [
+            "The Archives"
+        ],
+        "dmg": "70",
+        "iscrux": "No",
+        "update": "The Archives Update",
+        "danger": "High",
+        "intel": "Unknown",
+        "url": "https://static.wikitide.net/doorswiki/7/7d/Honcho_render.png"
+    },
+    {
+        "name": "Drone",
+        "floors": [
+            "The Archives"
+        ],
+        "dmg": "5",
+        "iscrux": "Yes",
+        "update": "The Archives Update",
+        "danger": "Mid",
+        "intel": "Low",
+        "url": "https://static.wikitide.net/doorswiki/a/a9/ENADRONE.gif"
+    },
+    {
+        "name": "Drone Stampede",
+        "floors": [
+            "The Archives"
+        ],
+        "dmg": "30",
+        "iscrux": "Yes",
+        "update": "The Archives Update",
+        "danger": "Mid",
+        "intel": "Low",
+        "url": "https://static.wikitide.net/doorswiki/1/1b/Drones_sprite.png"
+    },
+    {
+        "name": "Forget-Me-Not",
+        "floors": [
+            "The Archives"
+        ],
+        "dmg": "40",
+        "iscrux": "No",
+        "update": "The Archives Update",
+        "danger": "Mid",
+        "intel": "Mid",
+        "url": "https://static.wikitide.net/doorswiki/a/a4/Forget-Me-Not_render.png"
+    },
+    {
+        "name": "Teller",
+        "floors": [
+            "The Archives"
+        ],
+        "dmg": "50",
+        "iscrux": "No",
+        "update": "The Archives Update",
+        "danger": "High",
+        "intel": "Mechanical",
+        "url": "https://static.wikitide.net/doorswiki/1/11/Teller_render.png"
+    },
+    {
+        "name": "Bash",
+        "floors": [
+            "The Archives"
+        ],
+        "dmg": "40",
+        "iscrux": "Yes",
+        "update": "The Archives Update",
+        "danger": "High",
+        "intel": "Low",
+        "url": "https://static.wikitide.net/doorswiki/b/b6/Bash_sprite.png"
+    },
+    {
+        "name": "Scribbles",
+        "floors": [
+            "The Archives"
+        ],
+        "dmg": "10",
+        "iscrux": "No",
+        "update": "The Archives Update",
+        "danger": "High",
+        "intel": "Mid",
+        "url": "https://static.wikitide.net/doorswiki/a/a2/Scribbles_sprite.png"
+    },
+    {
+        "name": "Ransom",
+        "floors": [
+            "The Archives",
+            "The Stairwell",
+            "The Candy Vault"
+        ],
+        "dmg": "55",
+        "iscrux": "Yes",
+        "update": "The Archives Update",
+        "danger": "High",
+        "intel": "Low",
+        "url": "https://static.wikitide.net/doorswiki/8/80/Ransom_sprite.png"
+    },
+    {
+        "name": "Alma",
+        "floors": [
+            "The Archives"
+        ],
+        "dmg": "15",
+        "iscrux": "Yes",
+        "update": "The Archives Update",
+        "danger": "High",
+        "intel": "Mid",
+        "url": "https://static.wikitide.net/doorswiki/thumb/3/30/Alma_render.png/800px-Alma_render.png"
+    },
+    {
+        "name": "Fih",
+        "floors": [
+            "The Archives"
+        ],
+        "dmg": "0",
+        "iscrux": "No",
+        "update": "The Archives Update",
+        "danger": "None",
+        "intel": "Mechanical",
+        "url": "https://static.wikitide.net/doorswiki/thumb/a/a3/Fih_render.png/800px-Fih_render.png"
+    },
+    {
+        "name": "Currents",
+        "floors": [
+            "The Archives"
+        ],
+        "dmg": "10",
+        "iscrux": "No",
+        "update": "The Archives Update",
+        "danger": "High",
+        "intel": "Hazard",
+        "url": "https://static.wikitide.net/doorswiki/thumb/7/7b/Currents_Render.png/1920px-Currents_Render.png"
+    },
+    {
+        "name": "The World Lotus",
+        "floors": [
+            "The Hotel",
+            "The Mines",
+            "The Archives",
+            "The Outdoors",
+            "The Stairwell"
+        ],
+        "dmg": "0",
+        "iscrux": "No",
+        "update": "The Outdoors Update",
+        "danger": "High",
+        "intel": "High",
+        "url": "https://static.wikitide.net/doorswiki/thumb/c/cd/The_World_Lotus_render.png/1920px-The_World_Lotus_render.png"
+    },
+    {
+        "name": "Bramble",
+        "floors": [
+            "The Outdoors"
+        ],
+        "dmg": "Instant Death",
+        "iscrux": "No",
+        "update": "The Outdoors Update",
+        "danger": "High",
+        "intel": "High",
+        "url": "https://static.wikitide.net/doorswiki/thumb/8/8d/Bramble_render.png/800px-Bramble_render.png"
+    },
+    {
+        "name": "Eyestalk",
+        "floors": [
+            "The Outdoors"
+        ],
+        "dmg": "Instant Death",
+        "iscrux": "No",
+        "update": "The Outdoors Update",
+        "danger": "High",
+        "intel": "Mid",
+        "url": "https://static.wikitide.net/doorswiki/4/4d/Eyestalk_render.png"
+    },
+    {
+        "name": "Mandrake",
+        "floors": [
+            "The Outdoors"
+        ],
+        "dmg": "0",
+        "iscrux": "No",
+        "update": "The Outdoors Update",
+        "danger": "High",
+        "intel": "Low",
+        "url": "https://static.wikitide.net/doorswiki/thumb/3/36/Mandrake_render.png/1024px-Mandrake_render.png"
+    },
+    {
+        "name": "The Groundskeeper",
+        "floors": [
+            "The Outdoors"
+        ],
+        "dmg": "Instant Death",
+        "iscrux": "Yes",
+        "update": "The Outdoors Update",
+        "danger": "Mid",
+        "intel": "High",
+        "url": "https://static.wikitide.net/doorswiki/thumb/5/57/The_Groundskeeper_render.png/800px-The_Groundskeeper_render.png"
+    },
+    {
+        "name": "Surge",
+        "floors": [
+            "The Outdoors"
+        ],
+        "dmg": "40",
+        "iscrux": "No",
+        "update": "The Outdoors Update",
+        "danger": "High",
+        "intel": "Low",
+        "url": "https://static.wikitide.net/doorswiki/thumb/4/43/Surge_sprite.png/1024px-Surge_sprite.png"
+    },
+    {
+        "name": "Monument",
+        "floors": [
+            "The Outdoors"
+        ],
+        "dmg": "Instant Death",
+        "iscrux": "No",
+        "update": "The Outdoors Update",
+        "danger": "High",
+        "intel": "Low",
+        "url": "https://static.wikitide.net/doorswiki/thumb/8/8c/Monument_render.png/800px-Monument_render.png"
+    },
+    {
+        "name": "Caw",
+        "floors": [
+            "The Outdoors",
+            "The Candy Vault"
+        ],
+        "dmg": "0",
+        "iscrux": "No",
+        "update": "The Outdoors Update",
+        "danger": "None",
+        "intel": "Mid",
+        "url": "https://static.wikitide.net/doorswiki/thumb/f/fe/Caw_render.png/1024px-Caw_render.png"
+    },
+    {
+        "name": "Grampy",
+        "floors": [
+            "The Outdoors"
+        ],
+        "dmg": "0",
+        "iscrux": "No",
+        "update": "The Outdoors Update",
+        "danger": "None",
+        "intel": "High",
+        "url": "https://static.wikitide.net/doorswiki/thumb/9/92/Grampy_render.png/1024px-Grampy_render.png"
+    },
+    {
+        "name": "Creak",
+        "floors": [
+            "The Stairwell"
+        ],
+        "dmg": "Instant Death",
+        "iscrux": "Yes",
+        "update": "The Archives Update",
+        "danger": "High",
+        "intel": "High",
+        "url": "https://static.wikitide.net/doorswiki/thumb/9/96/Creak_render.png/400px-Creak_render.png"
+    },
+    {
+        "name": "Meld",
+        "floors": [
+            "The Stairwell"
+        ],
+        "dmg": "0",
+        "iscrux": "No",
+        "update": "The Archives Update",
+        "danger": "High",
+        "intel": "Low",
+        "url": "https://static.wikitide.net/doorswiki/thumb/3/33/MeldRender.png/1920px-MeldRender.png"
+    },
+    {
+        "name": "Cobbler",
+        "floors": [
+            "The Stairwell"
+        ],
+        "dmg": "0",
+        "iscrux": "No",
+        "update": "The Archives Update",
+        "danger": "None",
+        "intel": "High",
+        "url": "https://static.wikitide.net/doorswiki/thumb/b/b3/Cobbler_render.png/1024px-Cobbler_render.png"
+    },
+    {
+        "name": "Noise",
+        "floors": [
+            "The Stairwell"
+        ],
+        "dmg": "Instant Death",
+        "iscrux": "Yes",
+        "update": "The Archives Update",
+        "danger": "High",
+        "intel": "Low",
+        "url": "https://static.wikitide.net/doorswiki/thumb/9/9c/Noise_render.png/800px-Noise_render.png"
+    },
+    {
+        "name": "Hijack",
+        "floors": [
+            "The Stairwell"
+        ],
+        "dmg": "Instant Death",
+        "iscrux": "Yes",
+        "update": "The Archives Update",
+        "danger": "High",
+        "intel": "Low",
+        "url": "https://static.wikitide.net/doorswiki/thumb/6/65/Hijack2.png/800px-Hijack2.png"
+    },
+    {
+        "name": "Stem",
+        "floors": [
+            "The Stairwell"
+        ],
+        "dmg": "2",
+        "iscrux": "Yes",
+        "update": "The Archives Update",
+        "danger": "Mid",
+        "intel": "Low",
+        "url": "https://static.wikitide.net/doorswiki/thumb/b/b7/Stem_render.png/1024px-Stem_render.png"
+    },
+    {
+        "name": "Crushers",
+        "floors": [
+            "The Stairwell"
+        ],
+        "dmg": "Instant Death",
+        "iscrux": "No",
+        "update": "Access Granted Update",
+        "danger": "High",
+        "intel": "Hazard",
+        "url": "https://static.wikitide.net/doorswiki/thumb/3/32/Crusher_render.png/1024px-Crusher_render.png"
+    },
+    {
+        "name": "A-60",
+        "floors": [
+            "Chaos Mode",
+            "The Rooms"
+        ],
+        "dmg": "Instant Death",
+        "iscrux": "Yes",
+        "update": "The Hotel+ Update",
+        "danger": "High",
+        "intel": "Low",
+        "url": "https://static.wikitide.net/doorswiki/3/3f/A-60_sprite.png"
+    },
+    {
+        "name": "A-90",
+        "floors": [
+            "Chaos Mode",
+            "The Rooms"
+        ],
+        "dmg": "90",
+        "iscrux": "Yes",
+        "update": "The Hotel+ Update",
+        "danger": "High",
+        "intel": "Low",
+        "url": "https://static.wikitide.net/doorswiki/8/80/Ransom_sprite.png"
+    },
+    {
+        "name": "A-120",
+        "floors": [
+            "Chaos Mode",
+            "The Rooms"
+        ],
+        "dmg": "Instant Death",
+        "iscrux": "Yes",
+        "update": "The Hotel+ Update",
+        "danger": "High",
+        "intel": "Low",
+        "url": "https://static.wikitide.net/doorswiki/f/fb/A-120_sprite.png"
+    },
+    {
+        "name": "Evil Key",
+        "floors": [
+            "Super Hard Mode"
+        ],
+        "dmg": "Instant Death",
+        "iscrux": "No",
+        "update": "April Fools 2023 (Super Hard Mode)",
+        "danger": "High",
+        "intel": "Hazard",
+        "url": "https://static.wikitide.net/doorswiki/7/71/EVIL_KEY.png"
+    },
+    {
+        "name": "Banana Peel",
+        "floors": [
+            "Super Hard Mode",
+            "Battle Mode"
+        ],
+        "dmg": "10",
+        "iscrux": "No",
+        "update": "April Fools 2023 (Super Hard Mode)",
+        "danger": "High",
+        "intel": "Hazard",
+        "url": "https://static.wikitide.net/doorswiki/5/56/BANANA_PEEL.png"
+    },
+    {
+        "name": "Jeff The Killer",
+        "floors": [
+            "Chaos Mode",
+            "Super Hard Mode"
+        ],
+        "dmg": "75",
+        "iscrux": "No",
+        "update": "April Fools 2023 (Super Hard Mode)",
+        "danger": "High",
+        "intel": "Unknown",
+        "url": "https://static.wikitide.net/doorswiki/thumb/0/05/Jeff_the_Killer_render.png/500px-Jeff_the_Killer_render.png"
+    },
+    {
+        "name": "Greed",
+        "floors": [
+            "Super Hard Mode"
+        ],
+        "dmg": "100",
+        "iscrux": "No",
+        "update": "April Fools 2023 (Super Hard Mode)",
+        "danger": "Mid",
+        "intel": "Unknown",
+        "url": "https://static.wikitide.net/doorswiki/e/e8/GREED_sprite.png"
+    },
+    {
+        "name": "Subspace Tripmine",
+        "floors": [
+            "Super Hard Mode"
+        ],
+        "dmg": "190",
+        "iscrux": "No",
+        "update": "April Fools 2023 (Super Hard Mode)",
+        "danger": "High",
+        "intel": "Unknown",
+        "url": "https://static.wikitide.net/doorswiki/thumb/4/45/Subspace_Tripmine_render.png/400px-Subspace_Tripmine_render.png"
+    },
+    {
+        "name": "Jeep Seek",
+        "floors": [
+            "Super Hard Mode"
+        ],
+        "dmg": "Instant Death",
+        "iscrux": "Yes",
+        "update": "April Fools 2023 (Super Hard Mode)",
+        "danger": "High",
+        "intel": "Mid",
+        "url": "https://static.wikitide.net/doorswiki/thumb/2/29/Jeep_Seek_render.png/400px-Jeep_Seek_render.png"
+    },
+    {
+        "name": "Rush Clones",
+        "floors": [
+            "Chaos Mode",
+            "Super Hard Mode"
+        ],
+        "dmg": "Instant Death",
+        "iscrux": "Yes",
+        "update": "April Fools 2023 (Super Hard Mode)",
+        "danger": "High",
+        "intel": "Low",
+        "url": "https://static.wikitide.net/doorswiki/d/df/Rush_Clones.png"
+    },
+    {
+        "name": "Soyjack",
+        "floors": [
+            "Super Hard Mode"
+        ],
+        "dmg": "0",
+        "iscrux": "No",
+        "update": "April Fools 2023 (Super Hard Mode)",
+        "danger": "None",
+        "intel": "Unknown",
+        "url": "https://static.wikitide.net/doorswiki/0/0e/Soyjack_sprite.png"
+    },
+    {
+        "name": "Noob Figure",
+        "floors": [
+            "Super Hard Mode"
+        ],
+        "dmg": "Instant Death",
+        "iscrux": "Yes",
+        "update": "April Fools 2023 (Super Hard Mode)",
+        "danger": "High",
+        "intel": "Mid",
+        "url": "https://static.wikitide.net/doorswiki/3/35/Noob_Figure_render.png"
+    },
+    {
+        "name": "John Doe Figure",
+        "floors": [
+            "Super Hard Mode"
+        ],
+        "dmg": "Instant Death",
+        "iscrux": "Yes",
+        "update": "April Fools 2023 (Super Hard Mode)",
+        "danger": "High",
+        "intel": "Mid",
+        "url": "https://static.wikitide.net/doorswiki/thumb/2/20/Aprilfoolsdoorsfigurejonhdoe.webp/500px-Aprilfoolsdoorsfigurejonhdoe.webp"
+    },
+    {
+        "name": "Weirdcore Eye",
+        "floors": [
+            "Super Hard Mode"
+        ],
+        "dmg": "0",
+        "iscrux": "No",
+        "update": "April Fools 2023 (Super Hard Mode)",
+        "danger": "None",
+        "intel": "Unknown",
+        "url": "https://static.wikitide.net/doorswiki/0/06/Weirdcore_Eye_sprite.png"
+    },
+    {
+        "name": "Weirdcore Void",
+        "floors": [
+            "Super Hard Mode"
+        ],
+        "dmg": "0",
+        "iscrux": "No",
+        "update": "April Fools 2023 (Super Hard Mode)",
+        "danger": "None",
+        "intel": "Unknown",
+        "url": "https://static.wikitide.net/doorswiki/thumb/6/6f/Weirdcore_Void_sprite.png/1024px-Weirdcore_Void_sprite.png"
+    },
+    {
+        "name": "Chair Talker",
+        "floors": [
+            "Super Hard Mode"
+        ],
+        "dmg": "0",
+        "iscrux": "No",
+        "update": "April Fools 2023 (Super Hard Mode)",
+        "danger": "None",
+        "intel": "Unknown",
+        "url": "https://static.wikitide.net/doorswiki/thumb/e/e7/Chair_Talker_sprite.png/1024px-Chair_Talker_sprite.png"
+    },
+    {
+        "name": "Crying Girl",
+        "floors": [
+            "Super Hard Mode"
+        ],
+        "dmg": "0",
+        "iscrux": "No",
+        "update": "April Fools 2023 (Super Hard Mode)",
+        "danger": "None",
+        "intel": "Unknown",
+        "url": "https://static.wikitide.net/doorswiki/thumb/0/08/Crying_Girl_sprite.png/1024px-Crying_Girl_sprite.png"
+    },
+    {
+        "name": "Pink Light",
+        "floors": [
+            "Super Hard Mode"
+        ],
+        "dmg": "0",
+        "iscrux": "No",
+        "update": "April Fools 2023 (Super Hard Mode)",
+        "danger": "None",
+        "intel": "Unknown",
+        "url": "https://static.wikitide.net/doorswiki/thumb/7/7f/Pink_Light_sprite.png/1024px-Pink_Light_sprite.png"
+    },
+    {
+        "name": "Drakobloxxers",
+        "floors": [
+            "Retro Mode"
+        ],
+        "dmg": "5",
+        "iscrux": "No",
+        "update": "April Fools 2024 (Retro Mode)",
+        "danger": "High",
+        "intel": "Low",
+        "url": "https://static.wikitide.net/doorswiki/thumb/6/6c/Drakobloxxers_render.png/1024px-Drakobloxxers_render.png"
+    },
+    {
+        "name": "Seeking Wall",
+        "floors": [
+            "Retro Mode"
+        ],
+        "dmg": "98",
+        "iscrux": "No",
+        "update": "April Fools 2024 (Retro Mode)",
+        "danger": "High",
+        "intel": "Unknown",
+        "url": "https://static.wikitide.net/doorswiki/0/0b/Seeking_Wall_render.png"
+    },
+    {
+        "name": "Retro Figure",
+        "floors": [
+            "Retro Mode"
+        ],
+        "dmg": "0",
+        "iscrux": "No",
+        "update": "April Fools 2024 (Retro Mode)",
+        "danger": "None",
+        "intel": "Unknown",
+        "url": "https://static.wikitide.net/doorswiki/b/b5/Retro_Figure_render.png"
+    },
+    {
+        "name": "Retro Rush",
+        "floors": [
+            "Retro Mode"
+        ],
+        "dmg": "125",
+        "iscrux": "No",
+        "update": "April Fools 2024 (Retro Mode)",
+        "danger": "High",
+        "intel": "Low",
+        "url": "https://static.wikitide.net/doorswiki/c/c5/Retro_Rush_render.png"
+    },
+    {
+        "name": "Retro Ambush",
+        "floors": [
+            "Retro Mode"
+        ],
+        "dmg": "100",
+        "iscrux": "No",
+        "update": "April Fools 2024 (Retro Mode)",
+        "danger": "High",
+        "intel": "Low",
+        "url": "https://static.wikitide.net/doorswiki/thumb/e/e6/Retro_Ambush_render.png/920px-Retro_Ambush_render.png"
+    },
+    {
+        "name": "Retro Eyes",
+        "floors": [
+            "Retro Mode"
+        ],
+        "dmg": "10",
+        "iscrux": "No",
+        "update": "April Fools 2024 (Retro Mode)",
+        "danger": "High",
+        "intel": "Unknown",
+        "url": "https://static.wikitide.net/doorswiki/c/c2/Retro_Eyes_render.png"
+    },
+    {
+        "name": "Retro Screech",
+        "floors": [
+            "Retro Mode"
+        ],
+        "dmg": "40",
+        "iscrux": "No",
+        "update": "April Fools 2024 (Retro Mode)",
+        "danger": "High",
+        "intel": "Low",
+        "url": "https://static.wikitide.net/doorswiki/d/d4/Retro_Screech_render.png"
+    },
+    {
+        "name": "Retro Jeff",
+        "floors": [
+            "Retro Mode"
+        ],
+        "dmg": "0",
+        "iscrux": "No",
+        "update": "April Fools 2024 (Retro Mode)",
+        "danger": "None",
+        "intel": "High",
+        "url": "https://static.wikitide.net/doorswiki/2/2e/Retro_Jeff_render.png"
+    },
+    {
+        "name": "Retro El Goblino",
+        "floors": [
+            "Retro Mode"
+        ],
+        "dmg": "0",
+        "iscrux": "No",
+        "update": "April Fools 2024 (Retro Mode)",
+        "danger": "None",
+        "intel": "High",
+        "url": "https://static.wikitide.net/doorswiki/0/05/Retro_El_Goblino_render.png"
+    },
+    {
+        "name": "Retro Bob",
+        "floors": [
+            "Retro Mode"
+        ],
+        "dmg": "0",
+        "iscrux": "No",
+        "update": "April Fools 2024 (Retro Mode)",
+        "danger": "None",
+        "intel": "Unknown",
+        "url": "https://static.wikitide.net/doorswiki/3/35/Retro_Bob_render.png"
+    },
+    {
+        "name": "Treater",
+        "floors": [
+            "Trick or Treat",
+            "The Candy Vault"
+        ],
+        "dmg": "15",
+        "iscrux": "Yes",
+        "update": "Halloween 2025",
+        "danger": "Mid",
+        "intel": "Low",
+        "url": "https://static.wikitide.net/doorswiki/thumb/1/1c/Treaters_sprite.png/1097px-Treaters_sprite.png"
+    },
+    {
+        "name": "The Grimkeeper",
+        "floors": [
+            "Trick or Treat"
+        ],
+        "dmg": "Instant Death",
+        "iscrux": "Yes",
+        "update": "Halloween 2025",
+        "danger": "Mid",
+        "intel": "High",
+        "url": "https://static.wikitide.net/doorswiki/3/35/Grimkeeper_render.png"
+    },
+    {
+        "name": "Witch Grampy",
+        "floors": [
+            "Trick or Treat"
+        ],
+        "dmg": "0",
+        "iscrux": "No",
+        "update": "Halloween 2025",
+        "danger": "None",
+        "intel": "High",
+        "url": "https://static.wikitide.net/doorswiki/4/41/Witch_Grampy_Erender.png"
+    },
+    {
+        "name": "Princess Sally",
+        "floors": [
+            "Trick or Treat"
+        ],
+        "dmg": "66",
+        "iscrux": "Yes",
+        "update": "Halloween 2025",
+        "danger": "Mid",
+        "intel": "High",
+        "url": "https://static.wikitide.net/doorswiki/4/48/Princess_Sally_render.png"
+    },
+    {
+        "name": "Jack-o'-Lantern",
+        "floors": [
+            "Trick or Treat"
+        ],
+        "dmg": "0",
+        "iscrux": "No",
+        "update": "Halloween 2025",
+        "danger": "None",
+        "intel": "Unknown",
+        "url": "https://static.wikitide.net/doorswiki/3/3b/Jack-o-Lantern_sprite.png"
+    },
+    {
+        "name": "Bat Caw",
+        "floors": [
+            "Trick or Treat"
+        ],
+        "dmg": "0",
+        "iscrux": "No",
+        "update": "Halloween 2025",
+        "danger": "None",
+        "intel": "Mid",
+        "url": "https://static.wikitide.net/doorswiki/c/c7/Bat_Caw_render.png"
+    },
+    {
+        "name": "Pumpdrake",
+        "floors": [
+            "Trick or Treat"
+        ],
+        "dmg": "Instant Death",
+        "iscrux": "Yes",
+        "update": "Halloween 2025",
+        "danger": "High",
+        "intel": "Low",
+        "url": "https://static.wikitide.net/doorswiki/thumb/3/35/Pumpdrake_render.png/1024px-Pumpdrake_render.png"
+    },
+    {
+        "name": "The World Pumpkin",
+        "floors": [
+            "Trick or Treat"
+        ],
+        "dmg": "0",
+        "iscrux": "No",
+        "update": "Halloween 2025",
+        "danger": "High",
+        "intel": "High",
+        "url": "https://static.wikitide.net/doorswiki/thumb/3/3f/The_World_Pumpkin_Render.png/1280px-The_World_Pumpkin_Render.png"
+    },
+    {
+        "name": "Cringle",
+        "floors": [
+            "Cringle's Workshop"
+        ],
+        "dmg": "0",
+        "iscrux": "No",
+        "update": "Cringle's Workshop Update",
+        "danger": "None",
+        "intel": "High",
+        "url": "https://static.wikitide.net/doorswiki/thumb/a/aa/Cringle_render.png/806px-Cringle_render.png"
+    },
+    {
+        "name": "Frozen Ambush",
+        "floors": [
+            "Cringle's Workshop"
+        ],
+        "dmg": "45",
+        "iscrux": "Yes",
+        "update": "Cringle's Workshop Update",
+        "danger": "High",
+        "intel": "Low",
+        "url": "https://static.wikitide.net/doorswiki/6/69/Frozen_Ambush_sprite.png"
+    },
+    {
+        "name": "Krampus Figure",
+        "floors": [
+            "Cringle's Workshop"
+        ],
+        "dmg": "Instant Death",
+        "iscrux": "Yes",
+        "update": "Cringle's Workshop Update",
+        "danger": "High",
+        "intel": "Mid",
+        "url": "https://static.wikitide.net/doorswiki/thumb/d/d0/Krampus_Figure_render.png/781px-Krampus_Figure_render.png"
+    },
+    {
+        "name": "Subzero Screech",
+        "floors": [
+            "Cringle's Workshop"
+        ],
+        "dmg": "40",
+        "iscrux": "Yes",
+        "update": "Cringle's Workshop Update",
+        "danger": "High",
+        "intel": "Low",
+        "url": "https://static.wikitide.net/doorswiki/thumb/e/ea/Subzero_Screech_render.png/1024px-Subzero_Screech_render.png"
+    },
+    {
+        "name": "Snow Seek",
+        "floors": [
+            "Cringle's Workshop"
+        ],
+        "dmg": "0",
+        "iscrux": "No",
+        "update": "Cringle's Workshop Update",
+        "danger": "None",
+        "intel": "Mid",
+        "url": "https://static.wikitide.net/doorswiki/thumb/0/09/Snow_Seek_render.png/1024px-Snow_Seek_render.png"
+    },
+    {
+        "name": "Chat Control",
+        "floors": [
+            "Chaos Mode"
+        ],
+        "dmg": "10",
+        "iscrux": "No",
+        "update": "Chaos Mode Update",
+        "danger": "Mid",
+        "intel": "Unknown",
+        "url": "https://static.wikitide.net/doorswiki/thumb/d/d6/ChatIcon.png/100px-ChatIcon.png"
+    },
+    {
+        "name": "Rushing Light",
+        "floors": [
+            "Rush Mode"
+        ],
+        "dmg": "0",
+        "iscrux": "No",
+        "update": "April Fools 2026 (Rush Mode)",
+        "danger": "None",
+        "intel": "High",
+        "url": "https://static.wikitide.net/doorswiki/thumb/b/b1/Rushing_Light_sprite.png/400px-Rushing_Light_sprite.png"
+    },
+    {
+        "name": "Rush Figure",
+        "floors": [
+            "Rush Mode"
+        ],
+        "dmg": "Instant Death",
+        "iscrux": "Yes",
+        "update": "April Fools 2026 (Rush Mode)",
+        "danger": "High",
+        "intel": "Mid",
+        "url": "https://static.wikitide.net/doorswiki/thumb/0/09/RushFullTransparent.png/1171px-RushFullTransparent.png"
+    },
+    {
+        "name": "Rush Seek",
+        "floors": [
+            "Rush Mode"
+        ],
+        "dmg": "Instant Death",
+        "iscrux": "Yes",
+        "update": "April Fools 2026 (Rush Mode)",
+        "danger": "High",
+        "intel": "Mid",
+        "url": "https://static.wikitide.net/doorswiki/thumb/0/09/RushFullTransparent.png/1171px-RushFullTransparent.png"
+    },
+    {
+        "name": "Rush Ambush",
+        "floors": [
+            "Rush Mode"
+        ],
+        "dmg": "100",
+        "iscrux": "Yes",
+        "update": "April Fools 2026 (Rush Mode)",
+        "danger": "High",
+        "intel": "Low",
+        "url": "https://static.wikitide.net/doorswiki/thumb/0/09/RushFullTransparent.png/1171px-RushFullTransparent.png"
+    },
+    {
+        "name": "Rush Eyes",
+        "floors": [
+            "Rush Mode"
+        ],
+        "dmg": "10",
+        "iscrux": "Yes",
+        "update": "April Fools 2026 (Rush Mode)",
+        "danger": "High",
+        "intel": "Unknown",
+        "url": "https://static.wikitide.net/doorswiki/thumb/5/5c/Rush_Eyes_sprite.png/1198px-Rush_Eyes_sprite.png"
+    },
+    {
+        "name": "Rush Screech",
+        "floors": [
+            "Rush Mode"
+        ],
+        "dmg": "40",
+        "iscrux": "Yes",
+        "update": "April Fools 2026 (Rush Mode)",
+        "danger": "High",
+        "intel": "Low",
+        "url": "https://static.wikitide.net/doorswiki/thumb/d/d9/Rush_Screech_render.png/1024px-Rush_Screech_render.png"
+    },
+    {
+        "name": "Rush Halt",
+        "floors": [
+            "Rush Mode"
+        ],
+        "dmg": "60",
+        "iscrux": "Yes",
+        "update": "April Fools 2026 (Rush Mode)",
+        "danger": "High",
+        "intel": "Low",
+        "url": "https://static.wikitide.net/doorswiki/thumb/0/03/Rush_Halt_render.png/1022px-Rush_Halt_render.png"
+    },
+    {
+        "name": "Rush Dupe",
+        "floors": [
+            "Rush Mode"
+        ],
+        "dmg": "40",
+        "iscrux": "Yes",
+        "update": "April Fools 2026 (Rush Mode)",
+        "danger": "High",
+        "intel": "Mid",
+        "url": "https://static.wikitide.net/doorswiki/thumb/b/b3/Rush_Dupe_render.png/718px-Rush_Dupe_render.png"
+    },
+    {
+        "name": "Rush Sally",
+        "floors": [
+            "Rush Mode"
+        ],
+        "dmg": "33",
+        "iscrux": "Yes",
+        "update": "April Fools 2026 (Rush Mode)",
+        "danger": "Mid",
+        "intel": "High",
+        "url": "https://static.wikitide.net/doorswiki/thumb/e/e0/Rush_Sally_render.png/901px-Rush_Sally_render.png"
+    },
+    {
+        "name": "Rush Timothy",
+        "floors": [
+            "Rush Mode"
+        ],
+        "dmg": "5",
+        "iscrux": "Yes",
+        "update": "April Fools 2026 (Rush Mode)",
+        "danger": "High",
+        "intel": "Unknown",
+        "url": "https://static.wikitide.net/doorswiki/thumb/a/a5/Rush_Timothy_sprite.png/1024px-Rush_Timothy_sprite.png"
+    },
+    {
+        "name": "Rush Dread",
+        "floors": [
+            "Rush Mode"
+        ],
+        "dmg": "Instant Death",
+        "iscrux": "Yes",
+        "update": "April Fools 2026 (Rush Mode)",
+        "danger": "High",
+        "intel": "Low",
+        "url": "https://static.wikitide.net/doorswiki/5/52/Rush_Dread_sprite.png"
+    },
+    {
+        "name": "Rush Blitz",
+        "floors": [
+            "Rush Mode"
+        ],
+        "dmg": "100",
+        "iscrux": "Yes",
+        "update": "April Fools 2026 (Rush Mode)",
+        "danger": "High",
+        "intel": "Low",
+        "url": "https://static.wikitide.net/doorswiki/thumb/7/75/Rush_Blitz_sprite.png/1024px-Rush_Blitz_sprite.png"
+    },
+    {
+        "name": "Rush Lookman",
+        "floors": [
+            "Rush Mode"
+        ],
+        "dmg": "20",
+        "iscrux": "Yes",
+        "update": "April Fools 2026 (Rush Mode)",
+        "danger": "High",
+        "intel": "Low",
+        "url": "https://static.wikitide.net/doorswiki/thumb/d/db/Rush_Lookman_sprite.png/602px-Rush_Lookman_sprite.png"
+    },
+    {
+        "name": "Rush Jack",
+        "floors": [
+            "Rush Mode"
+        ],
+        "dmg": "0",
+        "iscrux": "No",
+        "update": "April Fools 2026 (Rush Mode)",
+        "danger": "None",
+        "intel": "Unknown",
+        "url": "https://static.wikitide.net/doorswiki/5/58/Rush_Jack_sprite.png"
+    },
+    {
+        "name": "Weavelings",
+        "floors": [
+            "The Candy Vault"
+        ],
+        "dmg": "0",
+        "iscrux": "No",
+        "update": "The Candy Vault Update",
+        "danger": "None",
+        "intel": "Low",
+        "url": "https://static.wikitide.net/doorswiki/thumb/c/c0/Weaveling_render.png/1242px-Weaveling_render.png"
+    },
+    {
+        "name": "Socker",
+        "floors": [
+            "The Candy Vault"
+        ],
+        "dmg": "0",
+        "iscrux": "Yes",
+        "update": "The Candy Vault Update",
+        "danger": "Mid",
+        "intel": "Unknown",
+        "url": "https://static.wikitide.net/doorswiki/thumb/c/c8/SockerRender2.png/967px-SockerRender2.png"
+    },
+    {
+        "name": "Lil Treat",
+        "floors": [
+            "The Candy Vault"
+        ],
+        "dmg": "0",
+        "iscrux": "No",
+        "update": "The Candy Vault Update",
+        "danger": "None",
+        "intel": "High",
+        "url": "https://static.wikitide.net/doorswiki/thumb/c/c6/LilTreatRender.png/666px-LilTreatRender.png"
+    },
+    {
+        "name": "Sir Abe C. II",
+        "floors": [
+            "The Candy Vault"
+        ],
+        "dmg": "Instant Death",
+        "iscrux": "Yes",
+        "update": "The Candy Vault Update",
+        "danger": "High",
+        "intel": "High",
+        "url": "https://static.wikitide.net/doorswiki/thumb/7/7a/SirAbeRender.png/830px-SirAbeRender.png"
+    },
+    {
+        "name": "Egocentric Portrait",
+        "floors": [
+            "The Candy Vault"
+        ],
+        "dmg": "0",
+        "iscrux": "Yes",
+        "update": "The Candy Vault Update",
+        "danger": "None",
+        "intel": "Unknown",
+        "url": "https://static.wikitide.net/doorswiki/thumb/d/d9/CandyVault_PortraitRender.png/850px-CandyVault_PortraitRender.png"
+    },
+    {
+        "name": "Chef Cobbler",
+        "floors": [
+            "The Candy Vault"
+        ],
+        "dmg": "0",
+        "iscrux": "No",
+        "update": "The Candy Vault Update",
+        "danger": "None",
+        "intel": "High",
+        "url": "https://static.wikitide.net/doorswiki/thumb/d/d8/Chef_Cobbler_render.png/500px-Chef_Cobbler_render.png"
+    },
+    {
+        "name": "Gween Cringle",
+        "floors": [
+            "The Candy Vault"
+        ],
+        "dmg": "0",
+        "iscrux": "No",
+        "update": "The Candy Vault Update",
+        "danger": "None",
+        "intel": "High",
+        "url": "https://static.wikitide.net/doorswiki/thumb/5/5f/Gween_Cringle_render.png/809px-Gween_Cringle_render.png"
+    },
+    {
+        "name": "Maid Alma",
+        "floors": [
+            "The Candy Vault"
+        ],
+        "dmg": "15",
+        "iscrux": "Yes",
+        "update": "The Candy Vault Update",
+        "danger": "High",
+        "intel": "Mid",
+        "url": "https://static.wikitide.net/doorswiki/e/ef/Maid_Alma2.webp"
+    },
+    {
+        "name": "Butler Honcho",
+        "floors": [
+            "The Candy Vault"
+        ],
+        "dmg": "0",
+        "iscrux": "No",
+        "update": "The Candy Vault Update",
+        "danger": "None",
+        "intel": "High",
+        "url": "https://static.wikitide.net/doorswiki/thumb/5/5d/Honcho_Butler_render.png/499px-Honcho_Butler_render.png"
+    },
+    {
+        "name": "Pumpkin Stem",
+        "floors": [
+            "The Candy Vault"
+        ],
+        "dmg": "5",
+        "iscrux": "Yes",
+        "update": "The Candy Vault Update",
+        "danger": "Mid",
+        "intel": "Low",
+        "url": "https://static.wikitide.net/doorswiki/thumb/a/ae/CarvedLifeStem.png/1054px-CarvedLifeStem.png"
+    },
+    {
+        "name": "Sadako Noise",
+        "floors": [
+            "The Candy Vault"
+        ],
+        "dmg": "Instant Death",
+        "iscrux": "Yes",
+        "update": "The Candy Vault Update",
+        "danger": "High",
+        "intel": "Low",
+        "url": "https://static.wikitide.net/doorswiki/thumb/1/15/NoiseHalloween26_render.png/819px-NoiseHalloween26_render.png"
+    },
+    {
+        "name": "Sadako Hijack",
+        "floors": [
+            "The Candy Vault"
+        ],
+        "dmg": "Instant Death",
+        "iscrux": "Yes",
+        "update": "The Candy Vault Update",
+        "danger": "High",
+        "intel": "Low",
+        "url": "https://static.wikitide.net/doorswiki/f/f3/SadakoHijack.png"
+    },
+    {
+        "name": "Healed Groundskeeper",
+        "floors": [
+            "The Candy Vault"
+        ],
+        "dmg": "0",
+        "iscrux": "No",
+        "update": "The Candy Vault Update",
+        "danger": "None",
+        "intel": "High",
+        "url": "https://static.wikitide.net/doorswiki/thumb/e/e2/Healed_Groundskeeper_render.png/598px-Healed_Groundskeeper_render.png"
+    },
+    {
+        "name": "Scarfed Sally",
+        "floors": [
+            "The Candy Vault"
+        ],
+        "dmg": "0",
+        "iscrux": "No",
+        "update": "The Candy Vault Update",
+        "danger": "None",
+        "intel": "High",
+        "url": "https://static.wikitide.net/doorswiki/thumb/5/59/Scarfed_Sally_render.png/748px-Scarfed_Sally_render.png"
+    },
+    {
+        "name": "Scarfless Grampy",
+        "floors": [
+            "The Candy Vault"
+        ],
+        "dmg": "0",
+        "iscrux": "No",
+        "update": "The Candy Vault Update",
+        "danger": "None",
+        "intel": "High",
+        "url": "https://static.wikitide.net/doorswiki/e/ed/Scarfless_Grampy_Erender.png"
+    },
+    {
+        "name": "Glitch",
+        "floors": [
+            "The Hotel",
+            "The Mines",
+            "The Backdoor",
+            "The Archives",
+            "The Outdoors",
+            "The Stairwell",
+            "Battle Mode",
+            "Chaos Mode",
+            "Daily Runs",
+            "Hotel-",
+            "Super Hard Mode",
+            "Retro Mode",
+            "Trick or Treat",
+            "Cringle's Workshop",
+            "Rush Mode",
+            "The Rooms",
+            "The Candy Vault"
+        ],
+        "dmg": "0",
+        "iscrux": "No",
+        "update": "Release",
+        "danger": "None",
+        "intel": "High",
+        "url": "https://static.wikitide.net/doorswiki/thumb/8/8b/Glitch_render.png/619px-Glitch_render.png"
+    },
+    {
+        "name": "RNIUSHcg==",
+        "floors": [
+            "The Hotel",
+            "The Mines",
+            "The Backdoor",
+            "The Archives",
+            "The Outdoors",
+            "The Stairwell",
+            "Chaos Mode",
+            "Daily Runs",
+            "Retro Mode",
+            "Trick or Treat",
+            "Cringle's Workshop",
+            "Rush Mode",
+            "The Rooms",
+            "The Candy Vault"
+        ],
+        "dmg": "100",
+        "iscrux": "Yes",
+        "update": "The Content Update",
+        "danger": "High",
+        "intel": "Low",
+        "url": "https://static.wikitide.net/doorswiki/c/cc/RNIUSHCg%3D%3D_sprite.png"
+    },
+    {
+        "name": "AR0xMBUSH",
+        "floors": [
+            "The Hotel",
+            "The Mines",
+            "The Backdoor",
+            "The Archives",
+            "The Outdoors",
+            "The Stairwell",
+            "Chaos Mode",
+            "Daily Runs",
+            "Retro Mode",
+            "Trick or Treat",
+            "Cringle's Workshop",
+            "Rush Mode",
+            "The Rooms",
+            "The Candy Vault"
+        ],
+        "dmg": "100",
+        "iscrux": "Yes",
+        "update": "The Content Update",
+        "danger": "High",
+        "intel": "Low",
+        "url": "https://static.wikitide.net/doorswiki/8/84/AR0xMBUSH_sprite.png"
+    },
+    {
+        "name": "SCJVEREECH",
+        "floors": [
+            "The Hotel",
+            "The Mines",
+            "The Backdoor",
+            "The Archives",
+            "The Outdoors",
+            "The Stairwell",
+            "Chaos Mode",
+            "Daily Runs",
+            "Retro Mode",
+            "Trick or Treat",
+            "Cringle's Workshop",
+            "Rush Mode",
+            "The Rooms",
+            "The Candy Vault"
+        ],
+        "dmg": 44,
+        "iscrux": "No",
+        "update": "The Content Update",
+        "danger": "High",
+        "intel": "Low",
+        "url": "https://static.wikitide.net/doorswiki/thumb/2/2a/SCJVEREECH_render.png/990px-SCJVEREECH_render.png"
+    }
+]

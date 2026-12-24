@@ -78,6 +78,7 @@ function getAmbience()
         case "5": url = "assets/sounds/ambienceBackdoor.flac"; break;
         case "6": url = "assets/sounds/ambienceGlitch.ogg"; break;
         case "7": url = "assets/sounds/ambienceCringle.flac"; break;
+        case "8": url = "https://static.wikitide.net/doorswiki/9/9c/DoorsManor-BeginningLoop_InGame_Loop.ogg"; break;
     }
 
     return url;
