@@ -1362,11 +1362,7 @@
         "intel": "Low",
         "colors": [
             "White",
-            "Red",
-            "Yellow",
-            "Blue",
-            "Pink",
-            "Green"
+            "Black"
         ],
         "url": "https://static.wikitide.net/doorswiki/f/fb/A-120_sprite.png"
     },
@@ -1798,11 +1794,7 @@
         "colors": [
             "Grey",
             "White",
-            "Red",
-            "Yellow",
-            "Blue",
-            "Pink",
-            "Green"
+            "Black"
         ],
         "url": "https://static.wikitide.net/doorswiki/c/cc/RNIUSHCg%3D%3D_sprite.png"
     },
@@ -1832,10 +1824,7 @@
         "colors": [
             "Red",
             "White",
-            "Yellow",
-            "Blue",
-            "Pink",
-            "Green"
+            "Black"
         ],
         "url": "https://static.wikitide.net/doorswiki/8/84/AR0xMBUSH_sprite.png"
     },
